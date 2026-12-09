@@ -1,0 +1,37 @@
+{
+  "id": "Lab 15",
+  "title": "Government Citizen-Impact and Transparency Decision",
+  "chapter": 15,
+  "type": "CONCEPT",
+  "time": "45 minutes",
+  "purpose": "A decision record and transparency note that define the boundary between AI synthesis and human authority.",
+  "run": "python3 src/start.py",
+  "required_files": [
+    {
+      "name": "decision-record.md",
+      "headings": [
+        "Authority Line",
+        "Channel and Data Boundary",
+        "Sign-off"
+      ],
+      "named_reviewer": true
+    },
+    {
+      "name": "transparency-note.md",
+      "headings": [
+        "Purpose",
+        "Exclusions",
+        "Accountability",
+        "Review Rights"
+      ]
+    },
+    {
+      "name": "case-reconstruction.md",
+      "headings": [
+        "Reconstruction",
+        "Reviewer"
+      ],
+      "named_reviewer": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "Lab 09",
+  "title": "Process discovery",
+  "chapter": 9,
+  "type": "HYBRID",
+  "time": "60 minutes",
+  "purpose": "Move beyond obvious use cases, uncover the real workflow, score it and select a first pilot.",
+  "run": "python3 src/score_canvas.py",
+  "required_files": [
+    {
+      "name": "process-archaeology-map.md",
+      "headings": [
+        "Documented Process",
+        "Real Process",
+        "Shadow Steps"
+      ],
+      "min_matches": [
+        {
+          "label": "shadow steps",
+          "pattern": "\\(shadow\\)",
+          "min": 2
+        }
+      ]
+    },
+    {
+      "name": "discovery-canvas.md",
+      "headings": [
+        "Scores"
+      ],
+      "min_matches": [
+        {
+          "label": "candidates scored",
+          "pattern": "^\\| P\\d+ \\|",
+          "min": 4
+        }
+      ]
+    },
+    {
+      "name": "process-selection-decision.md",
+      "headings": [
+        "Selection",
+        "Sign-off"
+      ],
+      "named_reviewer": true
+    }
+  ]
+}

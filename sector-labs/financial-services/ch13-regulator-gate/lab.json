@@ -1,0 +1,39 @@
+{
+  "id": "Lab 13",
+  "title": "Regulator Gate",
+  "chapter": 13,
+  "type": "CONCEPT",
+  "time": "60 minutes",
+  "purpose": "Map a financial services workflow to regulatory controls, define the customer detriment line and design an explainable audit trail.",
+  "run": "python3 src/start.py",
+  "required_files": [
+    {
+      "name": "regulator-control-map.md",
+      "headings": [
+        "Controls"
+      ]
+    },
+    {
+      "name": "customer-detriment-matrix.md",
+      "headings": [
+        "Matrix",
+        "Detriment Line"
+      ],
+      "min_matches": [
+        {
+          "label": "human-only rows",
+          "pattern": "Human decision only",
+          "min": 1
+        }
+      ]
+    },
+    {
+      "name": "explainability-record.md",
+      "headings": [
+        "Record Fields",
+        "Reviewer"
+      ],
+      "named_reviewer": true
+    }
+  ]
+}

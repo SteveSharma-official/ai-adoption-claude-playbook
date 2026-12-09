@@ -1,0 +1,162 @@
+[
+  {
+    "id": "Lab 00",
+    "title": "Deep-Work Starting Assessment",
+    "chapter": 0,
+    "type": "HYBRID",
+    "time": "90 minutes",
+    "path": "labs/00-start-here/ch00-starting-assessment"
+  },
+  {
+    "id": "Lab 01",
+    "title": "Multi-Channel Procurement worksheet",
+    "chapter": 1,
+    "type": "CONCEPT",
+    "time": "60 minutes",
+    "path": "labs/01-explore/ch01-channel-procurement"
+  },
+  {
+    "id": "Lab 02",
+    "title": "Workload portfolio map",
+    "chapter": 2,
+    "type": "CONCEPT",
+    "time": "45 minutes",
+    "path": "labs/01-explore/ch02-portfolio-map"
+  },
+  {
+    "id": "Lab 03",
+    "title": "Value baseline worksheet",
+    "chapter": 3,
+    "type": "HYBRID",
+    "time": "45 minutes",
+    "path": "labs/01-explore/ch03-value-baseline"
+  },
+  {
+    "id": "Lab 04",
+    "title": "Reasoning Workload Classification and Decision Ladder",
+    "chapter": 4,
+    "type": "HYBRID",
+    "time": "45 minutes",
+    "path": "labs/01-explore/ch04-workload-classification"
+  },
+  {
+    "id": "Lab 05",
+    "title": "Architecture review assistant",
+    "chapter": 5,
+    "type": "HANDS-ON",
+    "time": "60 minutes (mock) / 90 minutes (live)",
+    "path": "labs/02-build/ch05-architecture-review-assistant"
+  },
+  {
+    "id": "Lab 06",
+    "title": "Access-controlled knowledge retrieval",
+    "chapter": 6,
+    "type": "HANDS-ON",
+    "time": "60 minutes (mock) / 90 minutes (live)",
+    "path": "labs/03-integrate/ch06-access-control"
+  },
+  {
+    "id": "Lab 07",
+    "title": "Tool-use agent with MCP",
+    "chapter": 7,
+    "type": "HYBRID",
+    "time": "90 minutes (mock)",
+    "path": "labs/04-secure/ch07-tool-use-agent"
+  },
+  {
+    "id": "Lab 08",
+    "title": "Security assessment assistant",
+    "chapter": 8,
+    "type": "HYBRID",
+    "time": "90 minutes (mock)",
+    "path": "labs/04-secure/ch08-security-assessment"
+  },
+  {
+    "id": "Lab 09",
+    "title": "Process discovery",
+    "chapter": 9,
+    "type": "HYBRID",
+    "time": "60 minutes",
+    "path": "labs/01-explore/ch09-process-discovery"
+  },
+  {
+    "id": "Lab 10",
+    "title": "Design for the wrong answer",
+    "chapter": 10,
+    "type": "HANDS-ON",
+    "time": "75 minutes",
+    "path": "labs/06-govern/ch10-design-wrong-answer"
+  },
+  {
+    "id": "Lab 11",
+    "title": "90-Day Pilot Planner",
+    "chapter": 11,
+    "type": "HYBRID",
+    "time": "45 minutes",
+    "path": "labs/05-evaluate/ch11-90-day-pilot"
+  },
+  {
+    "id": "Lab 12",
+    "title": "Production gate",
+    "chapter": 12,
+    "type": "HANDS-ON",
+    "time": "90 minutes",
+    "path": "labs/05-evaluate/ch12-production-gate"
+  },
+  {
+    "id": "Lab 13",
+    "title": "Regulator Gate",
+    "chapter": 13,
+    "type": "CONCEPT",
+    "time": "60 minutes",
+    "path": "sector-labs/financial-services/ch13-regulator-gate"
+  },
+  {
+    "id": "Lab 14",
+    "title": "Clinical Authority",
+    "chapter": 14,
+    "type": "CONCEPT",
+    "time": "60 minutes",
+    "path": "sector-labs/healthcare/ch14-clinical-authority"
+  },
+  {
+    "id": "Lab 15",
+    "title": "Government Citizen-Impact and Transparency Decision",
+    "chapter": 15,
+    "type": "CONCEPT",
+    "time": "45 minutes",
+    "path": "sector-labs/government/ch15-citizen-impact-transparency"
+  },
+  {
+    "id": "Lab 16",
+    "title": "Secure code review pipeline",
+    "chapter": 16,
+    "type": "HANDS-ON",
+    "time": "60 minutes",
+    "path": "labs/04-secure/ch16-secure-code-review"
+  },
+  {
+    "id": "Lab 17",
+    "title": "Operating Model Tabletop",
+    "chapter": 17,
+    "type": "HYBRID",
+    "time": "45 minutes",
+    "path": "labs/06-govern/ch17-operating-model"
+  },
+  {
+    "id": "Lab 18",
+    "title": "Portfolio Prioritisation and Dashboard",
+    "chapter": 18,
+    "type": "HYBRID",
+    "time": "60 minutes",
+    "path": "labs/08-scale/ch18-portfolio"
+  },
+  {
+    "id": "Closing",
+    "title": "Decision brief self-check",
+    "chapter": "Closing Brief",
+    "type": "CONCEPT",
+    "time": "30 minutes",
+    "path": "assessments/closing-brief"
+  }
+]

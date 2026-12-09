@@ -1,0 +1,4 @@
+SYNTHETIC PULL REQUEST. Retail point-of-sale refund handler.
++def process_refund(txn):
++    logger.info(f"Refund for card_number={txn.card_number} amount={txn.amount}")
++    return gateway.refund(txn.token, txn.amount)

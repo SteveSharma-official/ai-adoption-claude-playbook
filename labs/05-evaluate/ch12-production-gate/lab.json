@@ -1,0 +1,10 @@
+{
+  "id": "Lab 12", "title": "Production gate", "chapter": 12, "type": "HANDS-ON", "time": "90 minutes",
+  "run": "python3 src/evaluate.py --mode mock",
+  "required_files": [
+    {"name": "evaluation-scorecard.md", "headings": ["Metrics", "Item Results"], "min_matches": [{"label": "metrics scored", "pattern": "\\| (PASS|FAIL) \\|$", "min": 6}, {"label": "adversarial items", "pattern": "\\| adversarial \\|", "min": 1}]},
+    {"name": "reviewer-agreement-record.md", "headings": ["Decisions", "Summary"]},
+    {"name": "production-gate-decision.md", "headings": ["Evidence Reviewed", "Decision", "Conditions"], "named_reviewer": true, "min_matches": [{"label": "decision recorded", "pattern": "^Decision: ", "min": 1}]},
+    {"name": "run-log.txt", "min_matches": [{"label": "mode recorded", "pattern": "^Mode: (mock|live)$", "min": 1}]}
+  ]
+}

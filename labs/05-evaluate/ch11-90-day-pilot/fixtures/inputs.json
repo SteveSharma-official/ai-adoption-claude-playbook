@@ -1,0 +1,23 @@
+{
+  "_synthetic": "Pilot measurements for Wattlemere Group (fictional).",
+  "baseline": {
+    "cycle_hours": 5.1,
+    "rework_pct": 8,
+    "backlog": 18
+  },
+  "pilot": {
+    "cycle_hours": 2.9,
+    "rework_pct": 6,
+    "reviewer_agreement_pct": 84
+  },
+  "targets": {
+    "cycle_reduction": 0.35,
+    "reviewer_agreement_pct": 75
+  },
+  "stop_events": [
+    {
+      "name": "fabricated high-risk clause reached a business owner",
+      "occurred": false
+    }
+  ]
+}

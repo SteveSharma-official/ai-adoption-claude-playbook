@@ -1,0 +1,1 @@
+anthropic[bedrock,vertex]>=0.40

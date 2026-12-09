@@ -1,0 +1,34 @@
+{
+  "id": "Lab 18",
+  "title": "Portfolio Prioritisation and Dashboard",
+  "chapter": 18,
+  "type": "HYBRID",
+  "time": "60 minutes",
+  "purpose": "A portfolio ranking worksheet and an executive dashboard specification.",
+  "run": "python3 src/rank_portfolio.py",
+  "required_files": [
+    {
+      "name": "portfolio-ranking.md",
+      "headings": [
+        "Ranking",
+        "Funded",
+        "Sign-off"
+      ],
+      "min_matches": [
+        {
+          "label": "use cases ranked",
+          "pattern": "^\\| U\\d+ \\|",
+          "min": 5
+        }
+      ],
+      "named_reviewer": true
+    },
+    {
+      "name": "dashboard-spec.md",
+      "headings": [
+        "Dimensions",
+        "Data Rules"
+      ]
+    }
+  ]
+}

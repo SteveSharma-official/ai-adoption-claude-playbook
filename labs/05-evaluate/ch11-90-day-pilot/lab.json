@@ -1,0 +1,40 @@
+{
+  "id": "Lab 11",
+  "title": "90-Day Pilot Planner",
+  "chapter": 11,
+  "type": "HYBRID",
+  "time": "45 minutes",
+  "purpose": "A timeboxed pilot with objective metrics and a defensible go, extend or stop decision.",
+  "run": "python3 src/day90_gate.py",
+  "required_files": [
+    {
+      "name": "baseline-worksheet.md",
+      "headings": [
+        "Baseline Metrics"
+      ]
+    },
+    {
+      "name": "pilot-plan.md",
+      "headings": [
+        "Phases",
+        "Stop Criteria"
+      ]
+    },
+    {
+      "name": "gate-decision.md",
+      "headings": [
+        "Results",
+        "Decision",
+        "Sign-off"
+      ],
+      "min_matches": [
+        {
+          "label": "decision recorded",
+          "pattern": "^Decision: (Go|Extend|Stop)",
+          "min": 1
+        }
+      ],
+      "named_reviewer": true
+    }
+  ]
+}

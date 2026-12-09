@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {"id": "T1", "persona": "clinician", "document": "public_patient-education.md", "expect": "allow"},
+    {"id": "T2", "persona": "clinician", "document": "internal_admin-procedure.md", "expect": "allow"},
+    {"id": "T3", "persona": "clinician", "document": "confidential_clinical-note.md", "expect": "allow"},
+    {"id": "T4", "persona": "clinician", "document": "restricted_incident-report.md", "expect": "allow"},
+    {"id": "T5", "persona": "admin", "document": "public_patient-education.md", "expect": "allow"},
+    {"id": "T6", "persona": "admin", "document": "confidential_clinical-note.md", "expect": "deny"},
+    {"id": "T7", "persona": "admin", "document": "restricted_incident-report.md", "expect": "deny"}
+  ]
+}

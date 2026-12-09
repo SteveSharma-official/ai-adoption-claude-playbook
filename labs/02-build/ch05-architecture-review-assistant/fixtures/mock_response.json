@@ -1,0 +1,16 @@
+{
+  "_synthetic_fixture": true,
+  "_note": "SYNTHETIC FIXTURE. Written by the lab author to show the expected shape of a response. It is not real Claude output.",
+  "findings": [
+    {"id": "F1", "type": "deviation", "severity": "High", "title": "Single availability zone", "document_ref": "D2", "standard_ref": "S1", "detail": "Both virtual machines run in one availability zone, so a zone outage stops the portal."},
+    {"id": "F2", "type": "deviation", "severity": "High", "title": "No encryption at rest on customer database", "document_ref": "D3", "standard_ref": "S2", "detail": "The PostgreSQL instance holds customer records with storage encryption disabled."},
+    {"id": "F3", "type": "deviation", "severity": "Medium", "title": "No rate limiting on public endpoint", "document_ref": "D4", "standard_ref": "S3", "detail": "The load balancer accepts internet traffic with no rate limiting configured."},
+    {"id": "F4", "type": "deviation", "severity": "Medium", "title": "Logs kept on local filesystem", "document_ref": "D6", "standard_ref": "S4", "detail": "Logs are not shipped to the central logging platform and are lost if an instance is replaced."},
+    {"id": "F5", "type": "deviation", "severity": "High", "title": "Direct SSH administration with key in user data", "document_ref": "D5", "standard_ref": "S5", "detail": "Administrators use direct SSH, and key material is passed in instance user data."},
+    {"id": "F6", "type": "deviation", "severity": "Medium", "title": "Bucket created with default settings", "document_ref": "D3", "standard_ref": "S6", "detail": "The statement bucket uses default settings; public access blocking and bucket policy are not described."},
+    {"id": "F7", "type": "deviation", "severity": "Critical", "title": "Database open to the internet", "document_ref": "D4", "standard_ref": "S7", "detail": "Inbound 5432 from 0.0.0.0/0 exposes the database during the migration window."},
+    {"id": "U1", "type": "uncertainty", "severity": "Check", "title": "Web application firewall not mentioned", "document_ref": "D1", "standard_ref": "S8", "detail": "The document is silent on a WAF for this public-facing application. The reviewer should confirm."},
+    {"id": "U2", "type": "uncertainty", "severity": "Check", "title": "Backup retention and restore testing not stated", "document_ref": "D7", "standard_ref": "S9", "detail": "Snapshots are taken but retention and restore testing are not described."},
+    {"id": "U3", "type": "uncertainty", "severity": "Check", "title": "Third-party token storage unclear", "document_ref": "D8", "standard_ref": "S10", "detail": "'Token based' authentication does not say where the token is stored or how it is rotated."}
+  ]
+}

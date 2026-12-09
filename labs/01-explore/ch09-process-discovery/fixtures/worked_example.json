@@ -1,0 +1,43 @@
+{
+  "files": {
+    "process-archaeology-map.md": {
+      "title": "Process Archaeology Map",
+      "sections": [
+        [
+          "Documented Process",
+          "Request intake > Standard intake > System validation > Official completion."
+        ],
+        [
+          "Real Process",
+          "Request intake > Manual data reformatting (shadow) > Standard intake > Ad hoc manager approval (shadow) > System validation > Manual edge-case handling (shadow) > Official completion."
+        ],
+        [
+          "Shadow Steps",
+          "| Step | Why it exists |\n|---|---|\n| Manual data reformatting | Intake form does not match the system schema |\n| Ad hoc manager approval | Policy threshold unclear for mid-value requests |\n| Manual edge-case handling | System rejects non-standard clauses |"
+        ]
+      ]
+    },
+    "discovery-canvas.md": {
+      "title": "Discovery Canvas",
+      "sections": [
+        [
+          "Scores",
+          "GENERATED"
+        ]
+      ]
+    },
+    "process-selection-decision.md": {
+      "title": "Process Selection Decision",
+      "sections": [
+        [
+          "Selection",
+          "GENERATED"
+        ],
+        [
+          "Sign-off",
+          "Signed off by: Operations Director (synthetic)"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "_synthetic_fixture": true,
+  "_note": "SYNTHETIC FIXTURE. Summaries written by the lab author. Not real Claude output.",
+  "summaries": {
+    "public_patient-education.md": "Patients should bring their Medicare card, medicines list and referral, and arrive early.",
+    "internal_admin-procedure.md": "Bookings are confirmed by SMS two days before; late cancellations are recorded.",
+    "confidential_clinical-note.md": "Synthetic patient with exertional chest discomfort; stress test planned, review in two weeks.",
+    "restricted_incident-report.md": "Medication delay incident on Ward 4 under root cause analysis; committee only."
+  }
+}

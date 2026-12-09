@@ -1,0 +1,35 @@
+{
+  "id": "Lab 03",
+  "title": "Value baseline worksheet",
+  "chapter": 3,
+  "type": "HYBRID",
+  "time": "45 minutes",
+  "purpose": "A value hypothesis grounded in a measured or planned baseline.",
+  "run": "python3 src/value_calc.py",
+  "required_files": [
+    {
+      "name": "value-baseline.md",
+      "headings": [
+        "Value Hypothesis",
+        "Baseline Measurement",
+        "Target",
+        "System of Record",
+        "Owner",
+        "Decision"
+      ],
+      "min_matches": [
+        {
+          "label": "decision recorded",
+          "pattern": "^Decision: ",
+          "min": 1
+        },
+        {
+          "label": "baseline hours stated",
+          "pattern": "\\d+(\\.\\d+)? hours",
+          "min": 2
+        }
+      ],
+      "named_reviewer": true
+    }
+  ]
+}

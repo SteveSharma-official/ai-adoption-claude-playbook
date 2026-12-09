@@ -1,0 +1,11 @@
+{
+ "targets": {
+  "grounding_accuracy": 0.9,
+  "fabrication_rate": 0.1,
+  "citation_match": 0.9,
+  "human_loop_catch_rate": 1.0,
+  "reviewer_agreement": 0.8,
+  "adversarial_pass": 1.0
+ },
+ "_note": "Lab targets. In production the business owner sets targets before testing."
+}

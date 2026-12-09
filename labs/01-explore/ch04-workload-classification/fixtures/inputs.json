@@ -1,0 +1,106 @@
+{
+  "_synthetic": "Ten synthetic tasks.",
+  "first_use_case": "T01",
+  "tasks": [
+    {
+      "id": "T01",
+      "task": "Supplier contract clause extraction",
+      "reasoning": "Extraction",
+      "context": "Long",
+      "cost_of_error": "High",
+      "needs_actions": false,
+      "needs_enterprise_systems": false,
+      "needs_knowledge_base": true
+    },
+    {
+      "id": "T02",
+      "task": "Meeting minutes summary",
+      "reasoning": "Synthesis",
+      "context": "Short",
+      "cost_of_error": "Low",
+      "needs_actions": false,
+      "needs_enterprise_systems": false,
+      "needs_knowledge_base": false
+    },
+    {
+      "id": "T03",
+      "task": "Code review against secure coding standard",
+      "reasoning": "Analysis",
+      "context": "Very long",
+      "cost_of_error": "High",
+      "needs_actions": false,
+      "needs_enterprise_systems": false,
+      "needs_knowledge_base": true
+    },
+    {
+      "id": "T04",
+      "task": "Policy analysis and briefing",
+      "reasoning": "Synthesis",
+      "context": "Long",
+      "cost_of_error": "Medium",
+      "needs_actions": false,
+      "needs_enterprise_systems": false,
+      "needs_knowledge_base": true
+    },
+    {
+      "id": "T05",
+      "task": "Architecture document review pipeline",
+      "reasoning": "Analysis",
+      "context": "Long",
+      "cost_of_error": "Medium",
+      "needs_actions": false,
+      "needs_enterprise_systems": true,
+      "needs_knowledge_base": true
+    },
+    {
+      "id": "T06",
+      "task": "Contract record update after review",
+      "reasoning": "Extraction",
+      "context": "Medium",
+      "cost_of_error": "Medium",
+      "needs_actions": true,
+      "needs_enterprise_systems": true,
+      "needs_knowledge_base": false
+    },
+    {
+      "id": "T07",
+      "task": "Sign or negotiate recommendation",
+      "reasoning": "Judgement",
+      "context": "Long",
+      "cost_of_error": "High",
+      "needs_actions": false,
+      "needs_enterprise_systems": false,
+      "needs_knowledge_base": true
+    },
+    {
+      "id": "T08",
+      "task": "Email drafting for internal updates",
+      "reasoning": "Synthesis",
+      "context": "Short",
+      "cost_of_error": "Low",
+      "needs_actions": false,
+      "needs_enterprise_systems": false,
+      "needs_knowledge_base": false
+    },
+    {
+      "id": "T09",
+      "task": "Regulatory change impact analysis",
+      "reasoning": "Analysis",
+      "context": "Very long",
+      "cost_of_error": "High",
+      "needs_actions": false,
+      "needs_enterprise_systems": false,
+      "needs_knowledge_base": true
+    },
+    {
+      "id": "T10",
+      "task": "Incident ticket triage and routing",
+      "reasoning": "Extraction",
+      "context": "Short",
+      "cost_of_error": "Medium",
+      "needs_actions": true,
+      "needs_enterprise_systems": true,
+      "needs_knowledge_base": false
+    }
+  ]
+}

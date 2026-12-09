@@ -1,0 +1,39 @@
+{
+  "id": "Lab 14",
+  "title": "Clinical Authority",
+  "chapter": 14,
+  "type": "CONCEPT",
+  "time": "60 minutes",
+  "purpose": "Map the clinical authority boundary, prevent AI-generated medical instructions and prove substantive clinician review.",
+  "run": "python3 src/start.py",
+  "required_files": [
+    {
+      "name": "clinical-authority-matrix.md",
+      "headings": [
+        "Matrix"
+      ]
+    },
+    {
+      "name": "patient-safety-boundary.md",
+      "headings": [
+        "Boundary",
+        "Device Classification"
+      ]
+    },
+    {
+      "name": "discharge-verification-log.md",
+      "headings": [
+        "Log",
+        "Reviewer"
+      ],
+      "min_matches": [
+        {
+          "label": "cases logged",
+          "pattern": "^\\| C-\\d+ \\|",
+          "min": 3
+        }
+      ],
+      "named_reviewer": true
+    }
+  ]
+}

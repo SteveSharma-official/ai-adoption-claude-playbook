@@ -1,0 +1,5 @@
+SYNTHETIC PULL REQUEST. Plant line controller speed change.
++def start_line(speed):
++    # temporary for commissioning
++    guard_interlock = False
++    controller.set_speed(speed)

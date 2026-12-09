@@ -1,0 +1,3 @@
+SYNTHETIC PULL REQUEST. Receipt formatting.
++def format_receipt(lines):
++    return "\n".join(f"{l.desc:<30}{l.amount:>8.2f}" for l in lines)

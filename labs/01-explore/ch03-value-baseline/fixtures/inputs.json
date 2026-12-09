@@ -1,0 +1,22 @@
+{
+  "_synthetic": "Measured review times for Wattlemere Group (fictional).",
+  "period": "four weeks, October 2026 (synthetic)",
+  "method": "matter system timestamps reconciled with reviewer time sheets",
+  "baseline_hours": [
+    4.5,
+    5.2,
+    3.8,
+    6.1,
+    4.9,
+    5.5,
+    4.2,
+    6.8,
+    5.0,
+    4.6,
+    5.9,
+    4.4
+  ],
+  "target_reduction": 0.4,
+  "monthly_volume": 40,
+  "baseline_rework_pct": 8
+}

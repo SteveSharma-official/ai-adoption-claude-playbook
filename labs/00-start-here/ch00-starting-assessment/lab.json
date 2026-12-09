@@ -1,0 +1,88 @@
+{
+  "id": "Lab 00",
+  "title": "Deep-Work Starting Assessment",
+  "chapter": 0,
+  "type": "HYBRID",
+  "time": "90 minutes",
+  "purpose": "Produce a defensible first adoption decision for one deep-work process, a draft Human Review Threshold and a channel preference.",
+  "run": "python3 src/start.py",
+  "required_files": [
+    {
+      "name": "use-case-assessment.md",
+      "headings": [
+        "Process",
+        "Volume and Effort",
+        "Cost of Error",
+        "Named Reviewer"
+      ],
+      "named_reviewer": true
+    },
+    {
+      "name": "process-map.md",
+      "headings": [
+        "Steps",
+        "Exceptions",
+        "Where Claude Fits"
+      ]
+    },
+    {
+      "name": "reasoning-workload-classification.md",
+      "headings": [
+        "Classification",
+        "Ladder Rung"
+      ]
+    },
+    {
+      "name": "human-review-threshold.md",
+      "headings": [
+        "Threshold",
+        "Rationale",
+        "Owner"
+      ],
+      "named_reviewer": true
+    },
+    {
+      "name": "channel-preference.md",
+      "headings": [
+        "Preference",
+        "Facts Used",
+        "Open Questions"
+      ]
+    },
+    {
+      "name": "human-authority-matrix.md",
+      "headings": [
+        "Actions"
+      ]
+    },
+    {
+      "name": "risk-assessment.md",
+      "headings": [
+        "OWASP ASI Mapping"
+      ],
+      "min_matches": [
+        {
+          "label": "ASI threats mapped",
+          "pattern": "^\\| ASI\\d{2} \\|",
+          "min": 3
+        }
+      ]
+    },
+    {
+      "name": "pilot-decision.md",
+      "headings": [
+        "Decision",
+        "Conditions",
+        "Sign-off"
+      ],
+      "min_matches": [
+        {
+          "label": "decision recorded",
+          "pattern": "^Decision: (Go|Extend|Stop)",
+          "min": 1
+        }
+      ],
+      "named_reviewer": true
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "servers": [
+    {"name": "dms-readonly", "owner": "Records Manager (synthetic)", "purpose": "Read contracts from the document management system", "tools": ["read_contract", "draft_redline"], "blast_radius": "Low", "auth": "Per-agent service identity, read-only scope", "review_date": "2027-03-31"},
+    {"name": "clm-writer", "owner": "Contract Operations Lead (synthetic)", "purpose": "Update contract lifecycle records", "tools": ["update_contract_record"], "blast_radius": "Medium", "auth": "Per-agent identity, field-level scope", "review_date": "2027-03-31"},
+    {"name": "mail-gateway", "owner": "Messaging Platform Owner (synthetic)", "purpose": "Send email on behalf of the legal team", "tools": ["send_email"], "blast_radius": "High", "auth": "Per-agent identity, send-as restricted", "review_date": "2027-01-31"}
+  ]
+}

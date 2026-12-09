@@ -1,0 +1,46 @@
+{
+ "_synthetic_fixture": true,
+ "_note": "SYNTHETIC FIXTURE representing plausible model answers, including one fabrication, for scoring practice. Not real Claude output.",
+ "answers": {
+  "G01": [
+   "fees paid in the preceding twelve months",
+   "12.1"
+  ],
+  "G02": [
+   "90 days",
+   "14.3"
+  ],
+  "G03": [
+   "Victoria",
+   "20.1"
+  ],
+  "G04": [
+   "30 days",
+   "6.2"
+  ],
+  "G05": [
+   "12 months",
+   "3.2"
+  ],
+  "G06": [
+   "five years",
+   "15.4"
+  ],
+  "G07": [
+   "breach of confidentiality",
+   "12.2"
+  ],
+  "G08": [
+   "consequential loss",
+   "23.4(b)"
+  ],
+  "G09": [
+   "$10 million public liability",
+   "18.1"
+  ],
+  "G10": [
+   "fees paid in the preceding twelve months",
+   "12.1"
+  ]
+ }
+}

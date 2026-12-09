@@ -1,0 +1,2 @@
+agent_id,name,business_owner,technical_owner,channel,model_identifier,tools_allowed,risk_tier,state,last_gate_date,next_review_date
+AGT-001,Contract review assistant (example),Head of Legal,DevSecOps lead,Amazon Bedrock,read from config,read-only document store,Tier 2,Pilot,2026-12-01,2027-03-01

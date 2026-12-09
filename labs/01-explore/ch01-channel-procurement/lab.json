@@ -1,0 +1,38 @@
+{
+  "id": "Lab 01",
+  "title": "Multi-Channel Procurement worksheet",
+  "chapter": 1,
+  "type": "CONCEPT",
+  "time": "60 minutes",
+  "purpose": "A channel decision that procurement, security and legal could sign.",
+  "run": "python3 src/start.py",
+  "required_files": [
+    {
+      "name": "channel-decision-record.md",
+      "headings": [
+        "Context",
+        "Procurement Facts",
+        "Security Facts",
+        "Legal Facts",
+        "Channel Comparison",
+        "Decision",
+        "Rationale",
+        "Positioning",
+        "Sign-off"
+      ],
+      "min_matches": [
+        {
+          "label": "six dimensions assessed",
+          "pattern": "^\\| (Contract|Data path|Identity|Logging|Residency|Support) \\|",
+          "min": 6
+        },
+        {
+          "label": "decision recorded",
+          "pattern": "^Decision: ",
+          "min": 1
+        }
+      ],
+      "named_reviewer": true
+    }
+  ]
+}

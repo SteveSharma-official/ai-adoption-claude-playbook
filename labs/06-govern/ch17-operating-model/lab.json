@@ -1,0 +1,35 @@
+{
+  "id": "Lab 17",
+  "title": "Operating Model Tabletop",
+  "chapter": 17,
+  "type": "HYBRID",
+  "time": "45 minutes",
+  "purpose": "An AI operating model RACI and an incident runbook validated in a tabletop.",
+  "run": "python3 src/tabletop.py",
+  "required_files": [
+    {
+      "name": "raci.md",
+      "headings": [
+        "RACI",
+        "Owners"
+      ],
+      "named_reviewer": true
+    },
+    {
+      "name": "incident-runbook.md",
+      "headings": [
+        "Triggers",
+        "Kill Switch Steps",
+        "Authority",
+        "Tabletop Result"
+      ],
+      "min_matches": [
+        {
+          "label": "tabletop passed",
+          "pattern": "^Result: PASS",
+          "min": 1
+        }
+      ]
+    }
+  ]
+}

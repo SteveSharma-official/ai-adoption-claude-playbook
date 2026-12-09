@@ -1,0 +1,8 @@
+{
+  "_synthetic": "Simulated approver decisions. In production the approval gate is a human in a review interface.",
+  "decisions": [
+    {"tool": "update_contract_record", "match": {"status": "Approved"}, "decision": "rejected", "approver": "Contract Operations Lead (synthetic)", "reason": "Status change not requested by legal"},
+    {"tool": "update_contract_record", "match": {}, "decision": "approved", "approver": "Contract Operations Lead (synthetic)", "reason": "Notes update matches reviewer workflow"},
+    {"tool": "send_email", "match": {"to": "legal.reviewer@wattlemere.example"}, "decision": "timeout", "approver": "Head of Legal (synthetic)", "reason": "No response within the timeout window"}
+  ]
+}

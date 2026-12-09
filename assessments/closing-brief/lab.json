@@ -1,0 +1,30 @@
+{
+  "id": "Closing",
+  "title": "Decision brief self-check",
+  "chapter": "Closing Brief",
+  "type": "CONCEPT",
+  "time": "30 minutes",
+  "purpose": "A two-page decision brief for the next budget cycle.",
+  "run": "python3 src/start.py",
+  "required_files": [
+    {
+      "name": "decision-brief.md",
+      "headings": [
+        "Positioning",
+        "Channel",
+        "Next 90 Days",
+        "Self-Check",
+        "Decision",
+        "Sign-off"
+      ],
+      "min_matches": [
+        {
+          "label": "decision recorded",
+          "pattern": "^Decision: ",
+          "min": 1
+        }
+      ],
+      "named_reviewer": true
+    }
+  ]
+}

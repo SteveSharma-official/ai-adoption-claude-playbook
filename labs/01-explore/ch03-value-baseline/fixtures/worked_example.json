@@ -1,0 +1,33 @@
+{
+  "files": {
+    "value-baseline.md": {
+      "title": "Value Baseline",
+      "sections": [
+        [
+          "Value Hypothesis",
+          "GENERATED"
+        ],
+        [
+          "Baseline Measurement",
+          "GENERATED"
+        ],
+        [
+          "Target",
+          "GENERATED"
+        ],
+        [
+          "System of Record",
+          "Matter management system timestamps and reviewer time sheets (synthetic)."
+        ],
+        [
+          "Owner",
+          "Named reviewer: Head of Legal (synthetic)"
+        ],
+        [
+          "Decision",
+          "GENERATED"
+        ]
+      ]
+    }
+  }
+}
