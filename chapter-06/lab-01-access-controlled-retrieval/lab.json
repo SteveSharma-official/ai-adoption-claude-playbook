@@ -2,6 +2,6 @@
   "id": "6.1",
   "title": "Access-Controlled Knowledge Retrieval",
   "starter_status": "FAIL",
-  "tenant_steps": false,
+  "tenant_steps": true,
   "has_solution_after_break": false
 }

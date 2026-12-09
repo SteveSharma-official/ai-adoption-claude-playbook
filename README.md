@@ -27,7 +27,7 @@ python -m pytest -q
 | Path | What it needs | Status |
 |---|---|---|
 | Local (default, every lab) | Python 3.11+, PyYAML, pytest. No API key, no cloud account. | LOCALLY VALIDATED (2026-12-09) |
-| Live probe (optional: Labs 5.1, 12.1, 16.1) | `requirements-live.txt`, `CLAUDE_CHANNEL` (direct, bedrock or vertex), `CLAUDE_MODEL` and the channel credential | CLOUD VALIDATION REQUIRED |
+| Live probe (optional: Labs 5.1, 6.1, 12.1, 16.1) | `requirements-live.txt`, `CLAUDE_CHANNEL` (direct, bedrock or vertex), `CLAUDE_MODEL` and the channel credential | CLOUD VALIDATION REQUIRED |
 
 Never point a probe at production data or a production account. See docs/live-mode-and-cost.md and docs/cost-and-cleanup.md.
 
@@ -40,7 +40,7 @@ Never point a probe at production data or a production account. See docs/live-mo
 | 3.1 | [Value Hypothesis and Baseline](chapter-03/lab-01-value-hypothesis-and-baseline/) | 3 | 5 (Evaluate) | Local | Passed |
 | 4.1 | [Reasoning Workload Classification and Decision Ladder](chapter-04/lab-01-workload-classification-and-decision-ladder/) | 4 | 2 (Build) | Local | Passed |
 | 5.1 | [Architecture Review Assistant](chapter-05/lab-01-architecture-review-assistant/) | 5 | 2 (Build) | Local + optional live probe | Passed |
-| 6.1 | [Access-Controlled Knowledge Retrieval](chapter-06/lab-01-access-controlled-retrieval/) | 6 | 4 (Secure) | Local | Passed |
+| 6.1 | [Access-Controlled Knowledge Retrieval](chapter-06/lab-01-access-controlled-retrieval/) | 6 | 4 (Secure) | Local + optional live probe | Passed |
 | 7.1 | [Tool-Use Agent and the Authority Gate](chapter-07/lab-01-tool-use-authority-gate/) | 7 | 4 (Secure) | Local | Passed |
 | 8.1 | [Security Control Catalogue and Kill Switch](chapter-08/lab-01-security-control-catalogue-and-kill-switch/) | 8 | 4 (Secure) | Local | Passed |
 | 9.1 | [Process Discovery](chapter-09/lab-01-process-discovery/) | 9 | 1 (Explore) | Local | Passed |

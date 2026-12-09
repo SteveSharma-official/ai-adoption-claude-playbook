@@ -59,7 +59,7 @@
     "folder": "chapter-06/lab-01-access-controlled-retrieval",
     "level": 4,
     "effort": "60 minutes",
-    "live": false,
+    "live": true,
     "break_rule": "unlabelled-default-open"
   },
   {

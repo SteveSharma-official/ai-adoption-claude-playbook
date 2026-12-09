@@ -3,7 +3,7 @@
 **Book:** Chapter 6, section "6.6 Lab 06: Access-Controlled Knowledge Retrieval"  
 **Difficulty:** Level 4 (Secure)  
 **Effort:** 60 minutes  
-**Execution paths:** Local (default, synthetic data, no API key)  
+**Execution paths:** Local (default, synthetic data, no API key); optional live probe against Claude (CLOUD VALIDATION REQUIRED)  
 **API key needed:** No (local path)  
 **Data:** synthetic only (Wattlemere Group is fictional; domain wattlemere.example)
 
@@ -77,7 +77,7 @@ python run.py
 Expected: `PASS`. Open `evidence/report.md` and `evidence/result.json`.
 
 ### Step 5. Secure
-Unlabelled documents default to restricted.
+Unlabelled documents default to restricted. Optional: `python ../../shared/scripts/live_probe.py 6.1` sends only authorised documents to Claude (CLOUD VALIDATION REQUIRED); see docs/live-mode-and-cost.md.
 Confirm `evidence/manifest.json` lists a SHA-256 hash for every evidence file.
 
 ### Step 6. Break It Safely
@@ -138,4 +138,4 @@ Delete `workspace/lab-6.1`. No cloud resources are created by the local lab.
 Add a project-scope dimension alongside classification.
 
 ---
-Validation status: LOCALLY VALIDATED (pytest, 2026-12-09)
+Validation status: LOCALLY VALIDATED (pytest, 2026-12-09); live probe CLOUD VALIDATION REQUIRED

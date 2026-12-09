@@ -1,6 +1,6 @@
 # Live Probes, Cost and Data Handling
 
-The local proof sequence never calls Claude. Three labs offer an optional live probe: 5.1 (architecture review), 12.1 (gold-set answers) and 16.1 (pull request review). They stay CLOUD VALIDATION REQUIRED until a run is recorded.
+The local proof sequence never calls Claude. Four labs offer an optional live probe: 5.1 (architecture review), 6.1 (authorised-document summaries after the access filter), 12.1 (gold-set answers) and 16.1 (pull request review). They stay CLOUD VALIDATION REQUIRED until a run is recorded.
 
 ## Before the first probe
 - Use a sandbox account, project or workspace you are authorised to use, with a spend limit.
