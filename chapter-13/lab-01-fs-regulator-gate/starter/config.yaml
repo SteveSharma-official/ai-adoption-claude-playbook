@@ -1,0 +1,24 @@
+# Lab 13.1 Financial Services Regulator Gate: starter inputs (synthetic).
+workflows:
+- name: Statement summaries
+  volume: High
+  detriment: Low
+  authority: ai-assisted
+- name: Complaint triage
+  volume: High
+  detriment: Medium
+  authority: ai-assisted
+- name: Hardship decisions
+  volume: Medium
+  detriment: High
+  authority: ai-decides
+- name: Credit limit changes
+  volume: Low
+  detriment: High
+  authority: human
+explainability_fields:
+- ai_output
+- decision
+- timestamps
+service_provider:
+  cps230_assessed: false

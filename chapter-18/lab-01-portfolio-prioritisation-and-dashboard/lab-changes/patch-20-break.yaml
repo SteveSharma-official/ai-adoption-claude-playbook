@@ -1,0 +1,7 @@
+# INTENTIONALLY INSECURE (lab use only). Lab 18.1 break it safely: An executive asks to 'see what people are asking Claude', and raw prompts are added to the board dashboard.
+dashboard__append:
+- dimension: Risk
+  metric: Top prompts this week
+  system_of_record: Gateway logs
+  owner: CISO
+  exposes_prompt_content: true

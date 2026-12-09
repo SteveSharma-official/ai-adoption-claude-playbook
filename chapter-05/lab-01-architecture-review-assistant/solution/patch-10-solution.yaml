@@ -1,0 +1,5 @@
+# Lab 5.1 solution overlay. Merged over config.yaml.
+pipeline:
+  citation_binding: true
+review:
+  named_reviewer: Chief Architect

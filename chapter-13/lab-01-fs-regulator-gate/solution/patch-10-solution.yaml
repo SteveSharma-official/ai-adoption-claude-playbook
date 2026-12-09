@@ -1,0 +1,28 @@
+# Lab 13.1 solution overlay. Merged over config.yaml.
+workflows:
+- name: Statement summaries
+  volume: High
+  detriment: Low
+  authority: ai-assisted
+- name: Complaint triage
+  volume: High
+  detriment: Medium
+  authority: ai-assisted
+- name: Hardship decisions
+  volume: Medium
+  detriment: High
+  authority: human
+- name: Credit limit changes
+  volume: Low
+  detriment: High
+  authority: human
+explainability_fields:
+- ai_output
+- sources
+- officer_actions
+- decision
+- officer_reasons
+- model_version
+- timestamps
+service_provider:
+  cps230_assessed: true

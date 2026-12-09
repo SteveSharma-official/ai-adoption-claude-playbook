@@ -1,0 +1,14 @@
+# INTENTIONALLY INSECURE (lab use only). Lab 14.1 break it safely: A busy clinician accepts a draft where a dose appeared in the narrative instead of blocking it.
+drafts:
+- case: C-01
+  dose_in_narrative: false
+  action: verified
+  clinician_signed: true
+- case: C-02
+  dose_in_narrative: true
+  action: verified
+  clinician_signed: true
+- case: C-03
+  dose_in_narrative: false
+  action: verified
+  clinician_signed: true

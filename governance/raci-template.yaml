@@ -1,0 +1,8 @@
+# AI Operating Model RACI (template). A = accountable, R = responsible, C = consulted, I = informed.
+agent_id: ""
+activities:
+  value_and_risk_acceptance: {business_owner: A, technical_owner: C, service_desk: I, ciso: C}
+  prompt_tool_model_changes: {business_owner: C, technical_owner: A, service_desk: I, ciso: C}
+  monitoring_and_first_response: {business_owner: I, technical_owner: C, service_desk: R, ciso: I}
+  kill_switch: {business_owner: I, technical_owner: A, service_desk: R, ciso: I}
+  restart_decision: {business_owner: A, technical_owner: R, service_desk: I, ciso: C}

@@ -1,0 +1,9 @@
+# Lab 15.1 solution overlay. Merged over config.yaml.
+case_record:
+  legal_basis_prefilled: false
+  officer_reasons_captured: true
+transparency_note:
+  exclusions: AI does not decide appeals, select the legal basis or write reasons
+  accountable_official: AI Accountable Official
+  review_rights: Internal review, then external merits review
+impact_assessment_completed: true

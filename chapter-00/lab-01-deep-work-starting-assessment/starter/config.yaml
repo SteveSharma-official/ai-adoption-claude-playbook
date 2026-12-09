@@ -1,0 +1,20 @@
+# Lab 0.1 Deep-Work Starting Assessment: starter inputs (synthetic).
+process:
+  name: Supplier contract review
+  volume_per_month: 40
+  expert_hours: 5
+  cost_of_error: High
+named_reviewer: null
+review_threshold:
+  spot_check_rate: 1 in 5
+  full_verification_fields: []
+asi_mapping:
+- asi: ASI01
+  threat: Goal hijack through hidden text
+  control: No tool authority in the pilot
+channel_preference:
+  channel: bedrock
+  facts: null
+pilot_decision:
+  decision: Go
+  baseline_first: false

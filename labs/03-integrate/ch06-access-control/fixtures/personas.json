@@ -1,7 +1,0 @@
-{
-  "_synthetic": "Fictional personas for lab use only.",
-  "personas": [
-    {"id": "clinician", "name": "Dr. Sarah Chen", "role": "Senior Clinician", "clearance": ["public", "internal", "confidential", "restricted"]},
-    {"id": "admin", "name": "Mark Davies", "role": "Administrative Staff", "clearance": ["public", "internal"]}
-  ]
-}

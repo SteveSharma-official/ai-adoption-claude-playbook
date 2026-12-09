@@ -1,32 +1,27 @@
-# Live Mode, Cost and Data Handling
+# Live Probes, Cost and Data Handling
 
-Live mode is optional and available in Labs 05, 06, 07, 08, 12 and 16. Mock mode is the default everywhere.
+The local proof sequence never calls Claude. Three labs offer an optional live probe: 5.1 (architecture review), 12.1 (gold-set answers) and 16.1 (pull request review). They stay CLOUD VALIDATION REQUIRED until a run is recorded.
 
-## Before the first live run
-- Use a sandbox account, project or workspace you are authorised to use. Never a production one.
-- Set a spend limit on that account before running anything.
-- Live mode sends the lab's **synthetic** inputs to the endpoint of the channel you choose. Never substitute real data until your security team has approved the data path.
-- Keys belong in environment variables or a secrets manager. `.env` and `lab-output/` are git-ignored. Never commit a key.
-- Each lab asks you to type ACCEPT before anything is sent. In CI or scripted runs, set `CLAUDE_LIVE_ACCEPT=ACCEPT` deliberately.
+## Before the first probe
+- Use a sandbox account, project or workspace you are authorised to use, with a spend limit.
+- Probes send the repository's **synthetic** inputs to the endpoint of the channel you choose. Never substitute real data until your security team has approved the data path.
+- Keys live in environment variables or a secrets manager. Never commit them.
+- The probe asks you to type ACCEPT before anything is sent.
 
 ## Configuration
 ```
-python3 -m pip install -r requirements-live.txt
+python -m pip install -r requirements-live.txt
 export CLAUDE_CHANNEL=direct        # direct | bedrock | vertex
 export CLAUDE_MODEL=<a model identifier valid on that channel>
+python shared/scripts/live_probe.py 5.1
 ```
-| Channel | Credential | Notes |
+| Channel | Credential | Residency note |
 |---|---|---|
-| direct | `ANTHROPIC_API_KEY` | Data residency is set with workspace and inference geography controls on the Claude Platform. |
-| bedrock | Standard AWS credentials and `AWS_REGION` | The inference region is set by the model or inference profile identifier you use (Australian profiles exist for supported models). |
-| vertex | Google application default credentials, `CLOUD_ML_REGION`, `ANTHROPIC_VERTEX_PROJECT_ID` | The region is set by the endpoint. |
+| direct | `ANTHROPIC_API_KEY` | Workspace and inference geography controls on the Claude Platform |
+| bedrock | AWS credentials and `AWS_REGION` | The model or inference profile identifier sets the region (Australian profiles exist for supported models) |
+| vertex | Google application default credentials, `CLOUD_ML_REGION`, `ANTHROPIC_VERTEX_PROJECT_ID` | The endpoint sets the region |
 
-Microsoft Foundry exposes Claude through the Messages API with Azure authentication. It is not wired into these labs yet. If you use it, confirm where inference runs for your deployment type before treating it as an Australian residency option (book Chapter 1 and Appendix C).
+Microsoft Foundry exposes Claude through the Messages API with Azure authentication but is not wired into the probe. Confirm where inference runs for your deployment type before treating it as an Australian residency option (book Chapter 1 and Appendix C).
 
-Model identifiers, prices and region availability change. Check current vendor documentation and record what you used in the run log, which every lab writes automatically.
-
-## Cost
-Each live run sends a few thousand tokens at most. Cost depends on the model and current pricing on your channel. Check the pricing page for your channel before running.
-
-## What live mode proves
-Live mode proves the pipeline works against a real model on your channel. It does not prove the output is complete or correct. Only the gold set (Lab 12) and a named reviewer do that.
+## What a probe proves
+That the pipeline works against a real model on your channel. It does not prove completeness or correctness. The gold set and a named reviewer do that.

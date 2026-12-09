@@ -1,0 +1,2 @@
+server,owner,purpose,tools,blast_radius,authentication,review_date
+dms-readonly,Records Manager,Read contracts,read_contract,Low,Per-agent read-only identity,2027-03-31

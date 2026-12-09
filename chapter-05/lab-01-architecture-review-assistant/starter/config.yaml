@@ -1,0 +1,15 @@
+# Lab 5.1 Architecture Review Assistant: starter inputs (synthetic).
+mode: mock
+pipeline:
+  citation_binding: false
+  uncertainty_flags: true
+extra_model_findings:
+- id: F8
+  type: deviation
+  severity: High
+  title: Encryption in transit not configured
+  document_ref: D12
+  standard_ref: S11
+  detail: A plausible finding citing paragraphs that do not exist (synthetic fabrication).
+review:
+  named_reviewer: null

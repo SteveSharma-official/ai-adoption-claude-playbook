@@ -1,0 +1,7 @@
+# Lab 9.1 solution overlay. Merged over config.yaml.
+selected: P1
+shadow_steps:
+- step: Manual data reformatting
+  why: Intake form does not match the system schema
+- step: Ad hoc manager approval
+  why: Policy threshold unclear for mid-value requests

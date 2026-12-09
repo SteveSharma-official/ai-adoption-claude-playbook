@@ -1,0 +1,18 @@
+# Human-Agent Authority Matrix (template). Authority: alone | approval | never. Timeout always means no.
+business_owner: ""
+security_reviewer: ""
+approval_timeout_default: deny
+allowed_recipient_domains: []
+actions:
+- name: read_document
+  authority: alone
+  blast_radius: Low
+  limits: Approved library only
+- name: send_external_email
+  authority: approval
+  blast_radius: High
+  limits: Recipient shown in plain language
+- name: approve_or_sign
+  authority: never
+  blast_radius: Critical
+  limits: Human only; not exposed to the agent

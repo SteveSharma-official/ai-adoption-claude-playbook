@@ -1,0 +1,46 @@
+# Lab 1.1 Multi-Channel Procurement Decision: starter inputs (synthetic).
+facts:
+  procurement:
+    agreements:
+    - Azure enterprise enrolment
+    - Divisional AWS agreement
+  security:
+    idp: Microsoft Entra ID
+    siem: Microsoft Sentinel
+  legal:
+    residency_required: true
+comparison:
+  direct:
+    contract: New Anthropic agreement
+    data_path: Anthropic
+    identity: SSO to Entra
+    logging: Export to Sentinel
+    residency: Workspace and inference geo settings
+    support: Anthropic
+  bedrock:
+    contract: Divisional AWS agreement
+    data_path: Customer AWS account
+    identity: IAM, new federation
+    logging: CloudTrail, new connector
+    residency: Australian inference profile
+    support: AWS
+  google_cloud:
+    contract: None
+    data_path: Customer Google Cloud project
+    identity: Not in use
+    logging: Not in use
+    support: Google
+  foundry:
+    contract: Existing Azure enrolment (confirm SKU)
+    data_path: Azure billing; inference location to verify
+    identity: Entra native
+    logging: Native to Sentinel
+    residency: Verify deployment type
+    support: Microsoft
+decision:
+  channel: foundry
+  residency_status: assumed
+  positioning: one of several
+  signed_off_by:
+    procurement: Procurement Lead
+    security: CISO delegate

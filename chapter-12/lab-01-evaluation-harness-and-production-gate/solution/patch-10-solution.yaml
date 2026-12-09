@@ -1,0 +1,6 @@
+# Lab 12.1 solution overlay. Merged over config.yaml.
+include_sets:
+- standard
+- edge
+- adversarial
+targets_set_before_testing: true

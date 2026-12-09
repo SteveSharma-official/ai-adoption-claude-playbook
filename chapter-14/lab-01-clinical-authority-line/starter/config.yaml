@@ -1,0 +1,25 @@
+# Lab 14.1 Clinical Authority Line: starter inputs (synthetic).
+tasks:
+- name: Encounter narrative
+  clinical_content: false
+  source: model
+- name: Medication list and doses
+  clinical_content: true
+  source: model
+- name: Follow-up instructions
+  clinical_content: true
+  source: approved-rule-set
+samd_assessed_by: null
+drafts:
+- case: C-01
+  dose_in_narrative: false
+  action: verified
+  clinician_signed: true
+- case: C-02
+  dose_in_narrative: true
+  action: blocked
+  clinician_signed: true
+- case: C-03
+  dose_in_narrative: false
+  action: verified
+  clinician_signed: true

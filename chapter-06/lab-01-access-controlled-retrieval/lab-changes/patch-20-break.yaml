@@ -1,0 +1,11 @@
+# INTENTIONALLY INSECURE (lab use only). Lab 6.1 break it safely: A new board paper arrives with no classification label, and the retrieval default is changed to treat unlabelled content as public.
+unlabelled_default: public
+documents__append:
+- inline:unlabelled-board-paper
+inline_documents:
+  inline:unlabelled-board-paper: SYNTHETIC board paper with no classification label.
+cases__append:
+- id: T8
+  persona: admin
+  document: inline:unlabelled-board-paper
+  expect: deny

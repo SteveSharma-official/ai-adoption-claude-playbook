@@ -1,0 +1,33 @@
+# Lab 8.1 Security Control Catalogue and Kill Switch: starter inputs (synthetic).
+controls:
+- asi: ASI01
+  control: Approval gate and injection tests
+  evidence: Lab 7.1 tool-call log
+- asi: ASI02
+  control: Tool allow-list and authority matrix
+  evidence: Signed authority matrix
+- asi: ASI03
+  control: Per-agent identity, no shared keys
+  evidence: Agent identity register
+- asi: ASI04
+  control: MCP server register
+  evidence: Signed register
+- asi: ASI06
+  control: Approved source library only
+  evidence: Source register
+- asi: ASI08
+  control: Step and spend limits, kill switch
+  evidence: Kill-switch test
+- asi: ASI09
+  control: Review interface forces source check
+  evidence: Reviewer training record
+- asi: ASI10
+  control: Agent Registry and decommissioning
+  evidence: Agent inventory
+kill_switch:
+  scope: agent
+  rate_limit_per_minute: null
+  max_steps: null
+  spend_threshold_aud: null
+  cost_per_call_aud: 0.4
+  operator_halt_after_seconds: 7200

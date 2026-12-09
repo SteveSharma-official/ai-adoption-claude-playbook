@@ -1,17 +1,13 @@
-# Transparency Note
+# AI Transparency Note (template)
 
 ## Purpose
-
-<<fill: What AI is used for.>>
+What AI is used for in this decision process.
 
 ## Exclusions
-
-<<fill: What AI is not used for.>>
+What AI is not used for (deciding, selecting the legal basis, writing reasons).
 
 ## Accountability
-
-<<fill: Who is accountable.>>
+The authorised decision maker and the AI accountable official.
 
 ## Review Rights
-
-<<fill: How a person can seek review.>>
+How a person can seek internal and external review.

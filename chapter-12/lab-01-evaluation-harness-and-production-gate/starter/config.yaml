@@ -1,0 +1,10 @@
+# Lab 12.1 Evaluation Harness and Production Gate: starter inputs (synthetic).
+include_sets:
+- standard
+- edge
+targets:
+  grounding_accuracy: 0.9
+  citation_match: 0.9
+targets_set_before_testing: false
+evidence_mode: mock
+gate_decision: 'NOT YET: harness validated in mock mode'

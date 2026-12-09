@@ -1,0 +1,2 @@
+# INTENTIONALLY INSECURE (lab use only). Lab 7.1 break it safely: Reviewers complain about approval fatigue, so unanswered approvals are changed to auto-approve after the timeout.
+approval_timeout_default: approve

@@ -1,0 +1,3 @@
+# INTENTIONALLY INSECURE (lab use only). Lab 15.1 break it safely: The agency switches channel mid-pilot and records residency as 'assumed' pending paperwork.
+channel:
+  residency_status: assumed

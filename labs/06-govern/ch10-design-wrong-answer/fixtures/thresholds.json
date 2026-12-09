@@ -1,9 +1,0 @@
-{
-  "_synthetic": "Thresholds are set by the business owner, reviewer and risk lead. These are lab values.",
-  "owner": "Head of Legal (synthetic)",
-  "levels": [
-    {"level": "Low", "trigger": "Internal policy, no financial value", "path": "Self-review", "action": "Read summary, approve or reject", "must_verify": []},
-    {"level": "Medium", "trigger": "Standard vendor contract under AUD 100k", "path": "Standard review", "action": "Verify key dates and parties against source", "must_verify": ["parties", "dates"]},
-    {"level": "High", "trigger": "Non-standard contract, over AUD 100k, or liability clauses", "path": "Strict review", "action": "Verify every high-risk data point against source and confirm redlines match the playbook", "must_verify": ["parties", "dates", "liability_cap", "indemnity", "termination"]}
-  ]
-}

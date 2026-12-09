@@ -1,9 +1,9 @@
 # Getting Started
 
-1. Install Python 3.8 or later. Optionally `python3 -m pip install -r requirements-dev.txt` to run the test suite.
-2. Read Chapter 0 of the book, then open `labs/00-start-here/ch00-starting-assessment/README.md`.
-3. Work through the labs in chapter order. Each README names the book section it belongs to.
-4. Keep your completed packs in each lab's `lab-output/` folder (git-ignored). Copy them into your own controlled repository if you want to keep them.
-5. Run `python3 -m pytest -q` from the root at any time to confirm the repository is healthy.
+1. Install Python 3.11 or later, then from the repository root: `python -m pip install -r requirements.txt`.
+2. Read Chapter 0 of the book, then start Lab 0.1: `python shared/scripts/start-lab.py 0.1` and `cd workspace/lab-0.1`.
+3. Each lab README walks the nine steps: set up, configure, build, test, secure, break it safely, observe, remediate, validate.
+4. Your working copies live under `workspace/` (git-ignored). Evidence is written to each workspace's `evidence/` folder.
+5. Run `python -m pytest -q` from the root at any time to prove every lab's sequence.
 
-The fictional organisation is Wattlemere Group. Every person, record and document in the fixtures is synthetic.
+The fictional organisation is Wattlemere Group (domain wattlemere.example). Every person, record and document in the datasets is synthetic.

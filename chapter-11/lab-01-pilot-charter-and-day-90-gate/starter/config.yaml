@@ -1,0 +1,13 @@
+# Lab 11.1 Pilot Charter and the Day 90 Gate: starter inputs (synthetic).
+declared_decision: Go
+baseline: {}
+pilot:
+  cycle_hours: 2.9
+  rework_pct: 6
+  reviewer_agreement_pct: 84
+targets:
+  cycle_reduction: 0.35
+  reviewer_agreement_pct: 75
+stop_events:
+- name: fabricated high-risk clause reached a business owner
+  occurred: false

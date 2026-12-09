@@ -1,0 +1,74 @@
+# Lab 2.1 Workload Portfolio Map: starter inputs (synthetic).
+requires_handoff: true
+handoffs: []
+workloads:
+- id: W01
+  name: Customer support bot
+  platform: agentforce
+  data_home: agentforce
+  justification: ''
+  must_not_use_ai: false
+  reason: ''
+- id: W02
+  name: Code generation
+  platform: claude
+  data_home: repositories
+  justification: Claude Code in the Enterprise seat; repositories are the data home
+  must_not_use_ai: false
+  reason: ''
+- id: W03
+  name: Contract review
+  platform: claude
+  data_home: dms
+  justification: ''
+  must_not_use_ai: false
+  reason: ''
+- id: W04
+  name: Enterprise search
+  platform: copilot
+  data_home: copilot
+  justification: ''
+  must_not_use_ai: false
+  reason: ''
+- id: W05
+  name: Statutory financial forecasting
+  platform: no-ai
+  data_home: erp
+  justification: ''
+  must_not_use_ai: true
+  reason: latency and auditability
+- id: W06
+  name: Marketing copy
+  platform: copilot
+  data_home: copilot
+  justification: ''
+  must_not_use_ai: false
+  reason: ''
+- id: W07
+  name: Legacy document analysis
+  platform: claude
+  data_home: file shares
+  justification: Very long documents; export governed by records manager
+  must_not_use_ai: false
+  reason: ''
+- id: W08
+  name: HR policy assistant
+  platform: copilot
+  data_home: copilot
+  justification: ''
+  must_not_use_ai: false
+  reason: ''
+- id: W09
+  name: Medical transcription
+  platform: specialist-vendor
+  data_home: specialist-vendor
+  justification: ''
+  must_not_use_ai: false
+  reason: ''
+- id: W10
+  name: Real-time fraud detection
+  platform: claude
+  data_home: fraud-engine
+  justification: ''
+  must_not_use_ai: true
+  reason: latency and auditability

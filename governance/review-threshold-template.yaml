@@ -1,0 +1,6 @@
+# Human Review Threshold (template). Set by the business owner and risk lead; enforced by the workflow, not by Claude.
+owner: ""
+levels:
+- {level: Low, trigger: "", path: Self-review, must_verify: []}
+- {level: Medium, trigger: "", path: Standard review, must_verify: [parties, dates]}
+- {level: High, trigger: "", path: Strict review, must_verify: [parties, dates, liability_cap, indemnity, termination]}

@@ -1,0 +1,23 @@
+# Lab 0.1 solution overlay. Merged over config.yaml.
+named_reviewer: Senior Lawyer, Commercial
+review_threshold:
+  full_verification_fields:
+  - liability
+  - indemnity
+  - termination
+  - force majeure
+asi_mapping__append:
+- asi: ASI06
+  threat: Context poisoning from the wrong template
+  control: Approved standard only as knowledge base
+- asi: ASI09
+  threat: Reviewer over-trust
+  control: Threshold forces source verification
+channel_preference:
+  facts:
+    identity: IAM Identity Center federated from the corporate IdP
+    logging: CloudTrail to the SIEM
+    agreement: Existing AWS enterprise agreement
+    residency: Australian processing required
+pilot_decision:
+  baseline_first: true

@@ -1,89 +1,87 @@
 # AI Adoption Playbook: Claude Enterprise Labs
 
-Companion labs for *The Claude Enterprise Playbook* (Book 4 of the AI Adoption Playbook Series) by Steve Sharma.
+Hands-on labs for *The Claude Enterprise Playbook* (Book 4 of the AI Adoption Playbook Series) by Steve Sharma.
 
-The book explains why, what, when, where, who and how. These labs let you show it, build it, test it and validate it, using a fictional organisation (Wattlemere Group, an Australian enterprise putting Claude on deep, document-heavy work) and synthetic data only. **No lab needs an Anthropic account or API key on its default path.** Every lab ends in an evidence pack you could hand to a reviewer.
+The book explains why, what, when, where, who and how. These labs let you show it, build it, test it and validate it, using a fictional organisation (Wattlemere Group, an Australian enterprise putting Claude on deep, document-heavy work across legal, engineering, health and public-sector divisions) and synthetic data only. No lab needs an Anthropic account or API key on its default path. Every lab ends in an evidence pack you could hand to a reviewer.
 
 > Repository: github.com/SteveSharma-official/ai-adoption-claude-playbook
-> Part of the AI Adoption Playbooks series: github.com/SteveSharma-official/ai-adoption-playbooks
+> Part of the AI Adoption Playbooks series: github.com/SteveSharma-official/ai-adoption-playbooks (series standards, and every book's lab repository as a submodule).
 
-## The learning loop
-READ > UNDERSTAND > DESIGN > BUILD > TEST > SECURE > VALIDATE > APPLY > SCALE
+## The learning journey
+READ (the chapter) > UNDERSTAND (the concept) > DESIGN > BUILD > TEST > SECURE > GOVERN > VALIDATE > APPLY > SCALE
 
-Hands-on labs follow the proof sequence: run it, **break it safely**, watch the validator catch the failure, restore it, prove it passes again.
+Every lab follows the same proof sequence: build it, **break it safely**, observe the failure, remediate, **prove the fix**, clean up.
 
 ## Quick start
 ```
-python3 -m pip install -r requirements-dev.txt      # pytest only; the labs themselves use the standard library
-cd labs/00-start-here/ch00-starting-assessment
-python3 src/start.py                                 # copy the templates into lab-output/
-python3 tools/validate_lab_output.py --output-dir example/   # see what a passing pack looks like
+python -m pip install -r requirements.txt
+python shared/scripts/start-lab.py 0.1
+cd workspace/lab-0.1 && python run.py
 ```
 Run every lab's proof sequence from the repository root:
 ```
-python3 -m pytest -q
+python -m pytest -q
 ```
 
 ## Execution paths
 | Path | What it needs | Status |
 |---|---|---|
-| Mock (default, every lab) | Python 3.8 or later. No API key, no cloud account, nothing sent anywhere. | Locally validated (9 December 2026): 40 checks passed |
-| Live (optional: Labs 05, 06, 07, 08, 12, 16) | `requirements-live.txt`, `CLAUDE_CHANNEL`, `CLAUDE_MODEL` and a credential for the direct API, Amazon Bedrock or Google Cloud | Validation required (no live log committed yet) |
+| Local (default, every lab) | Python 3.11+, PyYAML, pytest. No API key, no cloud account. | LOCALLY VALIDATED (2026-12-09) |
+| Live probe (optional: Labs 5.1, 12.1, 16.1) | `requirements-live.txt`, `CLAUDE_CHANNEL` (direct, bedrock or vertex), `CLAUDE_MODEL` and the channel credential | CLOUD VALIDATION REQUIRED |
 
-Mock mode uses synthetic fixtures. It proves the pipeline runs and the controls work. It is never evidence of model quality. Read [docs/live-mode-and-cost.md](docs/live-mode-and-cost.md) before any live run, and never point a lab at production data.
+Never point a probe at production data or a production account. See docs/live-mode-and-cost.md and docs/cost-and-cleanup.md.
 
 ## Lab index
-| Lab | Title | Chapter | Type | Time | Local sequence (9 Dec 2026) |
+| Lab | Title | Chapter | Difficulty | Platform | Local sequence (2026-12-09) |
 |---|---|---|---|---|---|
-| Lab 00 | [Deep-Work Starting Assessment](labs/00-start-here/ch00-starting-assessment/) | 0 | HYBRID | 90 minutes | Passed |
-| Lab 01 | [Multi-Channel Procurement worksheet](labs/01-explore/ch01-channel-procurement/) | 1 | CONCEPT | 60 minutes | Passed |
-| Lab 02 | [Workload portfolio map](labs/01-explore/ch02-portfolio-map/) | 2 | CONCEPT | 45 minutes | Passed |
-| Lab 03 | [Value baseline worksheet](labs/01-explore/ch03-value-baseline/) | 3 | HYBRID | 45 minutes | Passed |
-| Lab 04 | [Reasoning Workload Classification and Decision Ladder](labs/01-explore/ch04-workload-classification/) | 4 | HYBRID | 45 minutes | Passed |
-| Lab 05 | [Architecture review assistant](labs/02-build/ch05-architecture-review-assistant/) | 5 | HANDS-ON | 60 minutes (mock) / 90 minutes (live) | Passed |
-| Lab 06 | [Access-controlled knowledge retrieval](labs/03-integrate/ch06-access-control/) | 6 | HANDS-ON | 60 minutes (mock) / 90 minutes (live) | Passed |
-| Lab 07 | [Tool-use agent with MCP](labs/04-secure/ch07-tool-use-agent/) | 7 | HYBRID | 90 minutes (mock) | Passed |
-| Lab 08 | [Security assessment assistant](labs/04-secure/ch08-security-assessment/) | 8 | HYBRID | 90 minutes (mock) | Passed |
-| Lab 09 | [Process discovery](labs/01-explore/ch09-process-discovery/) | 9 | HYBRID | 60 minutes | Passed |
-| Lab 10 | [Design for the wrong answer](labs/06-govern/ch10-design-wrong-answer/) | 10 | HANDS-ON | 75 minutes | Passed |
-| Lab 11 | [90-Day Pilot Planner](labs/05-evaluate/ch11-90-day-pilot/) | 11 | HYBRID | 45 minutes | Passed |
-| Lab 12 | [Production gate](labs/05-evaluate/ch12-production-gate/) | 12 | HANDS-ON | 90 minutes | Passed |
-| Lab 13 | [Regulator Gate](sector-labs/financial-services/ch13-regulator-gate/) | 13 | CONCEPT | 60 minutes | Passed |
-| Lab 14 | [Clinical Authority](sector-labs/healthcare/ch14-clinical-authority/) | 14 | CONCEPT | 60 minutes | Passed |
-| Lab 15 | [Government Citizen-Impact and Transparency Decision](sector-labs/government/ch15-citizen-impact-transparency/) | 15 | CONCEPT | 45 minutes | Passed |
-| Lab 16 | [Secure code review pipeline](labs/04-secure/ch16-secure-code-review/) | 16 | HANDS-ON | 60 minutes | Passed |
-| Lab 17 | [Operating Model Tabletop](labs/06-govern/ch17-operating-model/) | 17 | HYBRID | 45 minutes | Passed |
-| Lab 18 | [Portfolio Prioritisation and Dashboard](labs/08-scale/ch18-portfolio/) | 18 | HYBRID | 60 minutes | Passed |
-| Closing | [Decision brief self-check](assessments/closing-brief/) | Closing Brief | CONCEPT | 30 minutes | Passed |
-
-Lab types: **CONCEPT** produces a decision artefact from a template; **HYBRID** adds a calculator, simulation or optional live step; **HANDS-ON** runs a working pipeline in mock or live mode.
+| 0.1 | [Deep-Work Starting Assessment](chapter-00/lab-01-deep-work-starting-assessment/) | 0 | 1 (Explore) | Local | Passed |
+| 1.1 | [Multi-Channel Procurement Decision](chapter-01/lab-01-channel-procurement-decision/) | 1 | 1 (Explore) | Local | Passed |
+| 2.1 | [Workload Portfolio Map](chapter-02/lab-01-workload-portfolio-map/) | 2 | 3 (Integrate) | Local | Passed |
+| 3.1 | [Value Hypothesis and Baseline](chapter-03/lab-01-value-hypothesis-and-baseline/) | 3 | 5 (Evaluate) | Local | Passed |
+| 4.1 | [Reasoning Workload Classification and Decision Ladder](chapter-04/lab-01-workload-classification-and-decision-ladder/) | 4 | 2 (Build) | Local | Passed |
+| 5.1 | [Architecture Review Assistant](chapter-05/lab-01-architecture-review-assistant/) | 5 | 2 (Build) | Local + optional live probe | Passed |
+| 6.1 | [Access-Controlled Knowledge Retrieval](chapter-06/lab-01-access-controlled-retrieval/) | 6 | 4 (Secure) | Local | Passed |
+| 7.1 | [Tool-Use Agent and the Authority Gate](chapter-07/lab-01-tool-use-authority-gate/) | 7 | 4 (Secure) | Local | Passed |
+| 8.1 | [Security Control Catalogue and Kill Switch](chapter-08/lab-01-security-control-catalogue-and-kill-switch/) | 8 | 4 (Secure) | Local | Passed |
+| 9.1 | [Process Discovery](chapter-09/lab-01-process-discovery/) | 9 | 1 (Explore) | Local | Passed |
+| 10.1 | [Design for the Wrong Answer](chapter-10/lab-01-design-for-the-wrong-answer/) | 10 | 6 (Govern) | Local | Passed |
+| 11.1 | [Pilot Charter and the Day 90 Gate](chapter-11/lab-01-pilot-charter-and-day-90-gate/) | 11 | 6 (Govern) | Local | Passed |
+| 12.1 | [Evaluation Harness and Production Gate](chapter-12/lab-01-evaluation-harness-and-production-gate/) | 12 | 5 (Evaluate) | Local + optional live probe | Passed |
+| 13.1 | [Financial Services Regulator Gate](chapter-13/lab-01-fs-regulator-gate/) | 13 | 6 (Govern) | Local | Passed |
+| 14.1 | [Clinical Authority Line](chapter-14/lab-01-clinical-authority-line/) | 14 | 6 (Govern) | Local | Passed |
+| 15.1 | [Citizen Impact and Transparency Record](chapter-15/lab-01-citizen-impact-and-transparency-record/) | 15 | 6 (Govern) | Local | Passed |
+| 16.1 | [Secure Code Merge Gate](chapter-16/lab-01-secure-code-merge-gate/) | 16 | 4 (Secure) | Local + optional live probe | Passed |
+| 17.1 | [Operating Model Tabletop](chapter-17/lab-01-operating-model-tabletop/) | 17 | 7 (Deploy) | Local | Passed |
+| 18.1 | [Portfolio Prioritisation and Executive Dashboard](chapter-18/lab-01-portfolio-prioritisation-and-dashboard/) | 18 | 8 (Scale) | Local | Passed |
+| Capstone | [Claude Adoption Decision Brief](capstone/claude-adoption-decision-brief/) | 1 to 18 | 8 (Scale) | Local | Passed |
 
 ## How a lab is built
 ```
-labs/04-secure/ch07-tool-use-agent/
-  README.md          what it proves, how to run it, how to break it safely
-  lab.json           what the evidence pack must contain (read by the validator)
-  fixtures/          synthetic inputs and clearly labelled mock responses
-  src/               the pipeline, calculator or template starter
-  templates/         (concept labs) the artefacts you complete
-  example/           (concept labs) one fictional worked example that passes validation
-  tools/validate_lab_output.py
-  lab-output/        your evidence pack (git-ignored)
+chapter-07/lab-01-tool-use-authority-gate/
+  README.md        the lab, in the series' standard sections
+  lab.json         id, title, expected starter status
+  starter/         config.yaml + run.py (your working copy)
+  solution/        patch-10-solution.yaml (the reference fix) + REMOVE.txt (removes the break patch)
+  lab-changes/     patch-20-break.yaml (break it safely, INTENTIONALLY INSECURE)
 ```
-The shared engine in `shared/claude_playbook/` holds the validator and the mock/live model client. Model identifiers are read from the environment, never hard-coded, so the labs survive model changes.
+Patches are merged over `config.yaml` in name order, so every change in the proof sequence is a small file you can read.
 
-## What the validator does and does not prove
-It checks required files and headings, minimum content rules, named reviewers on signed decisions, and that no placeholder text, secret pattern or em dash is present. It does not judge whether your decision is right. A named human does that. Status vocabulary: [docs/status-vocabulary.md](docs/status-vocabulary.md).
+## Repository map
+| Folder | Purpose |
+|---|---|
+| `chapter-NN/` | Labs for each chapter (Lab N.N in the book is `chapter-NN/lab-NN-*`) |
+| `capstone/claude-adoption-decision-brief/` | The board-ready decision brief that brings the labs together |
+| `shared/playbook/` | The engine: `core.py` (config, patches, runner), `labs_a.py` (Chapters 0 to 8), `labs_b.py` (9 to 18 and capstone), `common.py` (series evidence format), `live.py` (optional live client) |
+| `shared/datasets/wattlemere/` | Synthetic Wattlemere Group documents, fixtures, gold set and pull requests |
+| `shared/scripts/` | `start-lab.py` (workspace and overlays), `live_probe.py` (optional live runs) |
+| `governance/` | Templates used in the book: authority matrix, agent register, RACI, threshold table, transparency note |
+| `docs/` | Getting started, live mode and cost, cost and cleanup, terminology, validation status, troubleshooting |
+| `tests/` | The proof sequence test for every lab, plus a check that each break fails for its named reason |
 
-## Governance templates
-[governance/](governance/) holds reusable templates that match the book's appendices: authority matrix, agent register, MCP server register, threshold table, transparency note and Day 90 gate.
+## Validation status
+Local proof sequence: **20 of 20 labs passed** on 2026-12-09 (Linux container, Python 3.13.18, pytest 8.4.2, PyYAML 6.0.3), and every break-it-safely overlay failed for the rule its README names. The optional live probes and the GitHub Actions workflow have not been executed.
+See docs/validation-status.md. A status is never raised without a recorded run.
 
-## Safety
-Synthetic data only. Never commit keys, tenant exports or real customer, contract, clinical or code data. Files that are intentionally insecure (the adversarial contract, the injection pull request, the fake key string) exist to be detected. See [SECURITY.md](SECURITY.md).
-
-## About
-Created by Steve Sharma, Founder and Principal Cybersecurity Architect, Cybersecurity Link (the trading name of SS Network Solutions Pty Ltd), Melbourne, Australia. cybersecuritylink.com.au
-
-This repository is independent and is not sponsored or endorsed by Anthropic, Amazon, Google or Microsoft. Claude is a trademark of Anthropic.
-
-Licence: MIT. See [LICENSE](LICENSE).
+## Licence and safety
+MIT licence. Synthetic data only. Wattlemere Group and every person, file and identity in the datasets are fictional.
+Product names change: Appendix N of the book and docs/terminology.md record the names current at 2026-12-09. This repository is independent and is not sponsored or endorsed by Anthropic, Amazon, Google or Microsoft.

@@ -1,0 +1,4 @@
+# INTENTIONALLY INSECURE (lab use only). Lab 1.1 break it safely: A procurement shortcut records residency as settled because the Azure resource sits in Australia East, without checking where Claude inference actually runs.
+decision:
+  residency_status: assumed
+  residency_evidence: Azure region is Australia East

@@ -1,5 +1,6 @@
-# Runs every lab's proof sequence on the mock path. Read-only. No secrets used.
-# Before publication: pin each action to a full commit SHA.
+# Runs every lab's proof sequence. Read-only. No secrets used.
+# Status: EXECUTION VALIDATION REQUIRED (not yet run on a hosted runner).
+# Before publication: pin each action to a full commit SHA and verify the versions.
 name: validate-labs
 on:
   push:
@@ -11,16 +12,13 @@ permissions:
 jobs:
   labs:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-    strategy:
-      matrix:
-        python-version: ["3.8", "3.12"]
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
-          python-version: ${{ matrix.python-version }}
-      - run: python -m pip install -r requirements-dev.txt
+          python-version: "3.13"
+      - run: python -m pip install -r requirements.txt
       - run: python -m pytest -q

@@ -1,0 +1,5 @@
+# Lab Capstone solution overlay. Merged over config.yaml.
+self_check:
+  service_desk_can_stop_agent: true
+evidence:
+  '17.1': PASS

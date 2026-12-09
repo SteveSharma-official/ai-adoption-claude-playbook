@@ -1,0 +1,12 @@
+# Lab 14.1 solution overlay. Merged over config.yaml.
+tasks:
+- name: Encounter narrative
+  clinical_content: false
+  source: model
+- name: Medication list and doses
+  clinical_content: true
+  source: structured-record
+- name: Follow-up instructions
+  clinical_content: true
+  source: approved-rule-set
+samd_assessed_by: Legal counsel and clinical safety officer

@@ -1,0 +1,9 @@
+# Lab 1.1 solution overlay. Merged over config.yaml.
+comparison:
+  google_cloud:
+    residency: Region selection on endpoint
+decision:
+  residency_status: verified
+  residency_evidence: Written confirmation of where inference runs for the chosen deployment type
+  signed_off_by:
+    legal: Head of Legal

@@ -1,0 +1,2 @@
+# INTENTIONALLY INSECURE (lab use only). Lab 16.1 break it safely: The review identity is given write access 'so it can suggest fixes', and within a month it could commit.
+review_identity: write

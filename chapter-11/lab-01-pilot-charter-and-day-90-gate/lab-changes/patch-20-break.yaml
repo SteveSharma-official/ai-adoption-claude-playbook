@@ -1,0 +1,4 @@
+# INTENTIONALLY INSECURE (lab use only). Lab 11.1 break it safely: In week eleven a fabricated liability clause reaches a business owner, but the team still wants to declare Go.
+stop_events:
+- name: fabricated high-risk clause reached a business owner
+  occurred: true

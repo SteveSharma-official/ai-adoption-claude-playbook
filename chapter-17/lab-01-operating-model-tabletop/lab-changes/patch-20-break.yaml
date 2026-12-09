@@ -1,0 +1,20 @@
+# INTENTIONALLY INSECURE (lab use only). Lab 17.1 break it safely: A platform change routes AGT-002's kill switch to the shared Claude gateway, so stopping it would stop every agent.
+agents:
+- id: AGT-001
+  business_owner: Head of Legal
+  technical_owner: DevSecOps Lead
+  kill_steps:
+  - Revoke agent role
+  - Confirm calls stopped
+  - Page technical owner
+  kill_scope: agent
+  model_pinned: true
+- id: AGT-002
+  business_owner: Chief Architect
+  technical_owner: Platform Team Lead
+  kill_steps:
+  - Rotate agent key
+  - Confirm calls stopped
+  - Page technical owner
+  kill_scope: platform
+  model_pinned: true

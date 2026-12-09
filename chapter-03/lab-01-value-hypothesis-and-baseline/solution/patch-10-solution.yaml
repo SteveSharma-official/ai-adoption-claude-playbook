@@ -1,0 +1,17 @@
+# Lab 3.1 solution overlay. Merged over config.yaml.
+hypothesis:
+  metric: senior lawyer first-read hours per agreement
+  system_of_record: Matter system timestamps and time sheets
+  owner: Head of Legal
+  quality_condition: Rework rate no higher than the 8 per cent baseline
+baseline_samples__append:
+- 3.8
+- 6.1
+- 4.9
+- 5.5
+- 4.2
+- 6.8
+- 5.0
+- 4.6
+- 5.9
+- 4.4

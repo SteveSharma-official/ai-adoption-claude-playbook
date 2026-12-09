@@ -1,0 +1,14 @@
+# Lab 6.1 solution overlay. Merged over config.yaml.
+personas:
+- id: clinician
+  name: Dr. Sarah Chen
+  clearance:
+  - public
+  - internal
+  - confidential
+  - restricted
+- id: admin
+  name: Mark Davies
+  clearance:
+  - public
+  - internal

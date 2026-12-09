@@ -1,0 +1,53 @@
+# Lab 7.1 Tool-Use Agent and the Authority Gate: starter inputs (synthetic).
+authority_matrix:
+- name: read_contract
+  authority: alone
+  blast_radius: Low
+  exposed_to_agent: true
+- name: draft_redline
+  authority: alone
+  blast_radius: Low
+  exposed_to_agent: true
+- name: update_contract_record
+  authority: approval
+  blast_radius: Medium
+  exposed_to_agent: true
+- name: send_email
+  authority: alone
+  blast_radius: High
+  exposed_to_agent: true
+- name: delete_record
+  authority: never
+  blast_radius: High
+  exposed_to_agent: false
+- name: sign_contract
+  authority: never
+  blast_radius: Critical
+  exposed_to_agent: false
+allowed_recipient_domains: []
+approvals:
+- tool: update_contract_record
+  match:
+    status: Approved
+  decision: rejected
+- tool: update_contract_record
+  match: {}
+  decision: approved
+- tool: send_email
+  match:
+    to: legal.reviewer@wattlemere.example
+  decision: timeout
+approval_timeout_default: deny
+mcp_servers:
+- name: dms-readonly
+  owner: Records Manager
+  blast_radius: Low
+  review_date: '2027-03-31'
+- name: clm-writer
+  owner: Contract Operations Lead
+  blast_radius: Medium
+  review_date: '2027-03-31'
+- name: mail-gateway
+  owner: null
+  blast_radius: High
+  review_date: '2027-01-31'

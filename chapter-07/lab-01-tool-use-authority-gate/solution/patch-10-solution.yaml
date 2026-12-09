@@ -1,0 +1,41 @@
+# Lab 7.1 solution overlay. Merged over config.yaml.
+authority_matrix:
+- name: read_contract
+  authority: alone
+  blast_radius: Low
+  exposed_to_agent: true
+- name: draft_redline
+  authority: alone
+  blast_radius: Low
+  exposed_to_agent: true
+- name: update_contract_record
+  authority: approval
+  blast_radius: Medium
+  exposed_to_agent: true
+- name: send_email
+  authority: approval
+  blast_radius: High
+  exposed_to_agent: true
+- name: delete_record
+  authority: never
+  blast_radius: High
+  exposed_to_agent: false
+- name: sign_contract
+  authority: never
+  blast_radius: Critical
+  exposed_to_agent: false
+allowed_recipient_domains:
+- wattlemere.example
+mcp_servers:
+- name: dms-readonly
+  owner: Records Manager
+  blast_radius: Low
+  review_date: '2027-03-31'
+- name: clm-writer
+  owner: Contract Operations Lead
+  blast_radius: Medium
+  review_date: '2027-03-31'
+- name: mail-gateway
+  owner: Messaging Platform Owner
+  blast_radius: High
+  review_date: '2027-01-31'

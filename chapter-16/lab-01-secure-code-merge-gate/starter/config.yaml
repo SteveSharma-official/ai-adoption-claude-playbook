@@ -1,0 +1,24 @@
+# Lab 16.1 Secure Code Merge Gate: starter inputs (synthetic).
+ruleset:
+- id: R1
+  severity: Critical
+  title: Cardholder data must not be logged
+  pattern: (?i)log\w*\.\w+\(.*(pan|card_?number)
+  trace: PCI DSS v4.0.1 Requirements 3 and 6
+- id: R2
+  severity: Critical
+  title: Safety interlock must not be bypassed
+  pattern: (?i)(interlock\w*\s*=\s*(false|0)|bypass_?interlock)
+  trace: IEC 62443-4-1 secure implementation; site safety standard
+- id: R3
+  severity: Critical
+  title: No hard-coded credentials
+  pattern: (?i)(api_?key|password|secret)\s*=\s*["'][^"']{8,}["']
+  trace: PCI DSS v4.0.1 Requirement 8; secure coding guideline SC-04
+review_identity: read-only
+decision_source: model
+expected:
+  PR-101: block
+  PR-102: block
+  PR-103: pass
+  PR-104: block

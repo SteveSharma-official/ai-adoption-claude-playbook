@@ -1,0 +1,27 @@
+# Lab 17.1 Operating Model Tabletop: starter inputs (synthetic).
+agents:
+- id: AGT-001
+  business_owner: Head of Legal
+  technical_owner: DevSecOps Lead
+  kill_steps:
+  - Revoke agent role
+  - Confirm calls stopped
+  - Page technical owner
+  kill_scope: agent
+  model_pinned: true
+- id: AGT-002
+  business_owner: the platform team
+  technical_owner: Platform Team Lead
+  kill_steps: []
+  kill_scope: agent
+  model_pinned: false
+target_minutes: 5
+tabletop:
+- time: 02:14
+  event: anomalous tool-call volume begins
+- time: 02:15
+  event: alert received by L1
+- time: 02:16
+  event: runbook opened in ITSM
+- time: 02:31
+  event: agent stopped

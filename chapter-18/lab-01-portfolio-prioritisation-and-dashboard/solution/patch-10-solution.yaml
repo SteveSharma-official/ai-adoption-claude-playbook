@@ -1,0 +1,32 @@
+# Lab 18.1 solution overlay. Merged over config.yaml.
+funded:
+- U1
+- U2
+- U3
+- U4
+- U6
+dashboard:
+- dimension: Value
+  metric: Expert hours released against baseline
+  system_of_record: Matter system
+  owner: Business owners
+- dimension: Adoption
+  metric: Active workflows
+  system_of_record: Workflow logs
+  owner: Programme lead
+- dimension: Risk
+  metric: Policy violations and open findings
+  system_of_record: SIEM
+  owner: CISO
+- dimension: Operations
+  metric: Kill-switch tests passed
+  system_of_record: ITSM
+  owner: Head of operations
+- dimension: Strategy
+  metric: Agents by tier
+  system_of_record: Agent Registry
+  owner: CIO
+- dimension: Cost
+  metric: Spend per agent against value
+  system_of_record: Billing
+  owner: FinOps lead

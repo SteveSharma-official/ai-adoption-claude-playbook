@@ -1,0 +1,5 @@
+# Lab 11.1 solution overlay. Merged over config.yaml.
+baseline:
+  cycle_hours: 5.1
+  rework_pct: 8
+  backlog: 18

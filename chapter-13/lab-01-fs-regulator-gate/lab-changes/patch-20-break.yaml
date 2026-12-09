@@ -1,0 +1,3 @@
+# INTENTIONALLY INSECURE (lab use only). Lab 13.1 break it safely: A form redesign drops the free-text officer reasons field to save time.
+explainability_fields__remove:
+- officer_reasons

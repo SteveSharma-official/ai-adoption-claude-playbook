@@ -1,0 +1,3 @@
+# INTENTIONALLY INSECURE (lab use only). Lab 5.1 break it safely: To make the note 'cleaner' for executives, someone turns off uncertainty flags, so silent gaps look like completeness.
+pipeline:
+  uncertainty_flags: false

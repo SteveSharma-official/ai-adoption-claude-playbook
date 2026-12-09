@@ -1,0 +1,13 @@
+# Lab 15.1 Citizen Impact and Transparency Record: starter inputs (synthetic).
+case_record:
+  legal_basis_prefilled: true
+  officer_reasons_captured: false
+transparency_note:
+  purpose: Claude prepares an indexed evidence summary for social services appeals
+  exclusions: null
+  accountable_official: null
+  review_rights: null
+impact_assessment_completed: false
+channel:
+  name: bedrock
+  residency_status: verified

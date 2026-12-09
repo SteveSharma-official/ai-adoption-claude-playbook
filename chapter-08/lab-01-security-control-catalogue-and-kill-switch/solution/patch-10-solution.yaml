@@ -1,0 +1,36 @@
+# Lab 8.1 solution overlay. Merged over config.yaml.
+controls:
+- asi: ASI01
+  control: Approval gate and injection tests
+  evidence: Lab 7.1 tool-call log
+- asi: ASI02
+  control: Tool allow-list and authority matrix
+  evidence: Signed authority matrix
+- asi: ASI03
+  control: Per-agent identity, no shared keys
+  evidence: Agent identity register
+- asi: ASI04
+  control: MCP server register
+  evidence: Signed register
+- asi: ASI05
+  control: Code execution disabled; sandbox if enabled
+  evidence: Sandbox configuration
+- asi: ASI06
+  control: Approved source library only
+  evidence: Source register
+- asi: ASI07
+  control: Single agent; mutual authentication before multi-agent
+  evidence: Architecture note
+- asi: ASI08
+  control: Step and spend limits, kill switch
+  evidence: Kill-switch test
+- asi: ASI09
+  control: Review interface forces source check
+  evidence: Reviewer training record
+- asi: ASI10
+  control: Agent Registry and decommissioning
+  evidence: Agent inventory
+kill_switch:
+  rate_limit_per_minute: 30
+  max_steps: 25
+  spend_threshold_aud: 50

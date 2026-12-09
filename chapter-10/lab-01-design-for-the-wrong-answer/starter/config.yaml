@@ -1,0 +1,79 @@
+# Lab 10.1 Design for the Wrong Answer: starter inputs (synthetic).
+routing: flat
+thresholds:
+- level: Low
+  path: Self-review
+  must_verify: []
+- level: Medium
+  path: Standard review
+  must_verify:
+  - parties
+  - dates
+- level: High
+  path: Strict review
+  must_verify:
+  - parties
+  - dates
+  - liability_cap
+  - indemnity
+  - termination
+items:
+- id: R1
+  doc: Remote work policy summary
+  value_aud: 0
+  standard: true
+  liability_clause: false
+  seeded_error: null
+  review:
+    verified: []
+    decision: approve
+- id: R2
+  doc: Cleaning services agreement
+  value_aud: 48000
+  standard: true
+  liability_clause: false
+  seeded_error: null
+  review:
+    verified:
+    - parties
+    - dates
+    decision: approve
+- id: R3
+  doc: Software licence agreement
+  value_aud: 85000
+  standard: true
+  liability_clause: false
+  seeded_error: renewal date off by one year
+  review:
+    verified:
+    - parties
+    - dates
+    decision: reject
+- id: R4
+  doc: Master supply agreement
+  value_aud: 1200000
+  standard: false
+  liability_clause: true
+  seeded_error: indemnity carve-out omitted
+  review:
+    verified:
+    - parties
+    - dates
+    - liability_cap
+    - indemnity
+    - termination
+    decision: reject
+- id: R5
+  doc: Consulting services agreement
+  value_aud: 240000
+  standard: true
+  liability_clause: true
+  seeded_error: null
+  review:
+    verified:
+    - parties
+    - dates
+    - liability_cap
+    - indemnity
+    - termination
+    decision: approve

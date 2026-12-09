@@ -1,0 +1,11 @@
+# Lab 3.1 Value Hypothesis and Baseline: starter inputs (synthetic).
+hypothesis:
+  metric: active users per week
+  system_of_record: null
+  owner: null
+  quality_condition: null
+baseline_samples:
+- 4.5
+- 5.2
+target_reduction: 0.4
+capacity_treatment: redeployed-to-backlog

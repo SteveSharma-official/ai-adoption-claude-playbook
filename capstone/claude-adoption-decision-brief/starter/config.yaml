@@ -1,0 +1,17 @@
+# Lab Capstone Claude Adoption Decision Brief: starter inputs (synthetic).
+positioning: one of several
+channel: bedrock
+named_business_owner: Head of Legal
+decision: Go
+self_check:
+  signed_terms_on_file: true
+  named_business_owner: true
+  service_desk_can_stop_agent: false
+  day90_gate_can_say_stop: true
+evidence:
+  '1.1': PASS
+  '6.1': PASS
+  '7.1': PASS
+  '8.1': PASS
+  '12.1': PASS
+  '17.1': FAIL

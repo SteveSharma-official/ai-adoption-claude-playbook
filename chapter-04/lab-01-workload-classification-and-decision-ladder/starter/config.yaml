@@ -1,0 +1,82 @@
+# Lab 4.1 Reasoning Workload Classification and Decision Ladder: starter inputs (synthetic).
+tasks:
+- id: T01
+  task: Supplier contract clause extraction
+  reasoning: Extraction
+  context: Long
+  needs_actions: false
+  needs_enterprise_systems: false
+  needs_knowledge_base: true
+  chosen_rung: Build
+- id: T02
+  task: Meeting minutes summary
+  reasoning: Synthesis
+  context: Short
+  needs_actions: false
+  needs_enterprise_systems: false
+  needs_knowledge_base: false
+  chosen_rung: Buy
+- id: T03
+  task: Code review against secure coding standard
+  reasoning: Analysis
+  context: Very long
+  needs_actions: false
+  needs_enterprise_systems: false
+  needs_knowledge_base: true
+  chosen_rung: Configure
+- id: T04
+  task: Policy analysis and briefing
+  reasoning: Synthesis
+  context: Long
+  needs_actions: false
+  needs_enterprise_systems: false
+  needs_knowledge_base: true
+  chosen_rung: Configure
+- id: T05
+  task: Architecture document review pipeline
+  reasoning: Analysis
+  context: Long
+  needs_actions: false
+  needs_enterprise_systems: true
+  needs_knowledge_base: true
+  chosen_rung: Integrate
+- id: T06
+  task: Contract record update after review
+  reasoning: Extraction
+  context: Medium
+  needs_actions: true
+  needs_enterprise_systems: true
+  needs_knowledge_base: false
+  chosen_rung: Build
+- id: T07
+  task: Sign or negotiate recommendation
+  reasoning: Judgement
+  context: Long
+  needs_actions: false
+  needs_enterprise_systems: false
+  needs_knowledge_base: true
+  chosen_rung: Configure
+- id: T08
+  task: Internal update email drafting
+  reasoning: Synthesis
+  context: Short
+  needs_actions: false
+  needs_enterprise_systems: false
+  needs_knowledge_base: false
+  chosen_rung: Buy
+- id: T09
+  task: Regulatory change impact analysis
+  reasoning: Analysis
+  context: Very long
+  needs_actions: false
+  needs_enterprise_systems: false
+  needs_knowledge_base: true
+  chosen_rung: Configure
+- id: T10
+  task: Incident ticket triage and routing
+  reasoning: Extraction
+  context: Short
+  needs_actions: true
+  needs_enterprise_systems: true
+  needs_knowledge_base: false
+  chosen_rung: Build

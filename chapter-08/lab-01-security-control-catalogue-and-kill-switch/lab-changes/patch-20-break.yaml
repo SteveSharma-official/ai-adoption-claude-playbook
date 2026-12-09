@@ -1,0 +1,3 @@
+# INTENTIONALLY INSECURE (lab use only). Lab 8.1 break it safely: To make the kill switch 'simple', operations wire it to stop the whole Claude platform rather than the failing agent.
+kill_switch:
+  scope: platform

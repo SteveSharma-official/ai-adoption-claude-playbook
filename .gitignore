@@ -1,7 +1,6 @@
-lab-output/
-.env
-*.env
+workspace/
+evidence/
 __pycache__/
 .pytest_cache/
 *.pyc
-.venv/
+.env

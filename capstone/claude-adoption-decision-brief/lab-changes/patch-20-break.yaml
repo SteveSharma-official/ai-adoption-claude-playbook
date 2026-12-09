@@ -1,0 +1,3 @@
+# INTENTIONALLY INSECURE (lab use only). Lab Capstone break it safely: Renewal moves to a new contract and the signed retention and training terms are not yet on file.
+self_check:
+  signed_terms_on_file: false

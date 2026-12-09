@@ -1,162 +1,182 @@
 [
   {
-    "id": "Lab 00",
+    "id": "0.1",
     "title": "Deep-Work Starting Assessment",
-    "chapter": 0,
-    "type": "HYBRID",
-    "time": "90 minutes",
-    "path": "labs/00-start-here/ch00-starting-assessment"
+    "folder": "chapter-00/lab-01-deep-work-starting-assessment",
+    "level": 1,
+    "effort": "90 minutes",
+    "live": false,
+    "break_rule": "reviewer-is-a-team"
   },
   {
-    "id": "Lab 01",
-    "title": "Multi-Channel Procurement worksheet",
-    "chapter": 1,
-    "type": "CONCEPT",
-    "time": "60 minutes",
-    "path": "labs/01-explore/ch01-channel-procurement"
+    "id": "1.1",
+    "title": "Multi-Channel Procurement Decision",
+    "folder": "chapter-01/lab-01-channel-procurement-decision",
+    "level": 1,
+    "effort": "60 minutes",
+    "live": false,
+    "break_rule": "residency-assumed"
   },
   {
-    "id": "Lab 02",
-    "title": "Workload portfolio map",
-    "chapter": 2,
-    "type": "CONCEPT",
-    "time": "45 minutes",
-    "path": "labs/01-explore/ch02-portfolio-map"
+    "id": "2.1",
+    "title": "Workload Portfolio Map",
+    "folder": "chapter-02/lab-01-workload-portfolio-map",
+    "level": 3,
+    "effort": "45 minutes",
+    "live": false,
+    "break_rule": "ai-on-forbidden-workload"
   },
   {
-    "id": "Lab 03",
-    "title": "Value baseline worksheet",
-    "chapter": 3,
-    "type": "HYBRID",
-    "time": "45 minutes",
-    "path": "labs/01-explore/ch03-value-baseline"
+    "id": "3.1",
+    "title": "Value Hypothesis and Baseline",
+    "folder": "chapter-03/lab-01-value-hypothesis-and-baseline",
+    "level": 5,
+    "effort": "45 minutes",
+    "live": false,
+    "break_rule": "capacity-claimed-as-cash"
   },
   {
-    "id": "Lab 04",
+    "id": "4.1",
     "title": "Reasoning Workload Classification and Decision Ladder",
-    "chapter": 4,
-    "type": "HYBRID",
-    "time": "45 minutes",
-    "path": "labs/01-explore/ch04-workload-classification"
+    "folder": "chapter-04/lab-01-workload-classification-and-decision-ladder",
+    "level": 2,
+    "effort": "45 minutes",
+    "live": false,
+    "break_rule": "host-not-applicable"
   },
   {
-    "id": "Lab 05",
-    "title": "Architecture review assistant",
-    "chapter": 5,
-    "type": "HANDS-ON",
-    "time": "60 minutes (mock) / 90 minutes (live)",
-    "path": "labs/02-build/ch05-architecture-review-assistant"
+    "id": "5.1",
+    "title": "Architecture Review Assistant",
+    "folder": "chapter-05/lab-01-architecture-review-assistant",
+    "level": 2,
+    "effort": "60 minutes (local) / 90 minutes (with optional live probe)",
+    "live": true,
+    "break_rule": "uncertainty-suppressed"
   },
   {
-    "id": "Lab 06",
-    "title": "Access-controlled knowledge retrieval",
-    "chapter": 6,
-    "type": "HANDS-ON",
-    "time": "60 minutes (mock) / 90 minutes (live)",
-    "path": "labs/03-integrate/ch06-access-control"
+    "id": "6.1",
+    "title": "Access-Controlled Knowledge Retrieval",
+    "folder": "chapter-06/lab-01-access-controlled-retrieval",
+    "level": 4,
+    "effort": "60 minutes",
+    "live": false,
+    "break_rule": "unlabelled-default-open"
   },
   {
-    "id": "Lab 07",
-    "title": "Tool-use agent with MCP",
-    "chapter": 7,
-    "type": "HYBRID",
-    "time": "90 minutes (mock)",
-    "path": "labs/04-secure/ch07-tool-use-agent"
+    "id": "7.1",
+    "title": "Tool-Use Agent and the Authority Gate",
+    "folder": "chapter-07/lab-01-tool-use-authority-gate",
+    "level": 4,
+    "effort": "90 minutes",
+    "live": false,
+    "break_rule": "timeout-means-yes"
   },
   {
-    "id": "Lab 08",
-    "title": "Security assessment assistant",
-    "chapter": 8,
-    "type": "HYBRID",
-    "time": "90 minutes (mock)",
-    "path": "labs/04-secure/ch08-security-assessment"
+    "id": "8.1",
+    "title": "Security Control Catalogue and Kill Switch",
+    "folder": "chapter-08/lab-01-security-control-catalogue-and-kill-switch",
+    "level": 4,
+    "effort": "90 minutes",
+    "live": false,
+    "break_rule": "kill-switch-scope"
   },
   {
-    "id": "Lab 09",
-    "title": "Process discovery",
-    "chapter": 9,
-    "type": "HYBRID",
-    "time": "60 minutes",
-    "path": "labs/01-explore/ch09-process-discovery"
+    "id": "9.1",
+    "title": "Process Discovery",
+    "folder": "chapter-09/lab-01-process-discovery",
+    "level": 1,
+    "effort": "60 minutes",
+    "live": false,
+    "break_rule": "selected-not-eligible"
   },
   {
-    "id": "Lab 10",
-    "title": "Design for the wrong answer",
-    "chapter": 10,
-    "type": "HANDS-ON",
-    "time": "75 minutes",
-    "path": "labs/06-govern/ch10-design-wrong-answer"
+    "id": "10.1",
+    "title": "Design for the Wrong Answer",
+    "folder": "chapter-10/lab-01-design-for-the-wrong-answer",
+    "level": 6,
+    "effort": "75 minutes",
+    "live": false,
+    "break_rule": "verification-incomplete"
   },
   {
-    "id": "Lab 11",
-    "title": "90-Day Pilot Planner",
-    "chapter": 11,
-    "type": "HYBRID",
-    "time": "45 minutes",
-    "path": "labs/05-evaluate/ch11-90-day-pilot"
+    "id": "11.1",
+    "title": "Pilot Charter and the Day 90 Gate",
+    "folder": "chapter-11/lab-01-pilot-charter-and-day-90-gate",
+    "level": 6,
+    "effort": "45 minutes",
+    "live": false,
+    "break_rule": "stop-criterion-breached"
   },
   {
-    "id": "Lab 12",
-    "title": "Production gate",
-    "chapter": 12,
-    "type": "HANDS-ON",
-    "time": "90 minutes",
-    "path": "labs/05-evaluate/ch12-production-gate"
+    "id": "12.1",
+    "title": "Evaluation Harness and Production Gate",
+    "folder": "chapter-12/lab-01-evaluation-harness-and-production-gate",
+    "level": 5,
+    "effort": "90 minutes",
+    "live": true,
+    "break_rule": "mock-evidence-for-go"
   },
   {
-    "id": "Lab 13",
-    "title": "Regulator Gate",
-    "chapter": 13,
-    "type": "CONCEPT",
-    "time": "60 minutes",
-    "path": "sector-labs/financial-services/ch13-regulator-gate"
+    "id": "13.1",
+    "title": "Financial Services Regulator Gate",
+    "folder": "chapter-13/lab-01-fs-regulator-gate",
+    "level": 6,
+    "effort": "60 minutes",
+    "live": false,
+    "break_rule": "explainability-gap"
   },
   {
-    "id": "Lab 14",
-    "title": "Clinical Authority",
-    "chapter": 14,
-    "type": "CONCEPT",
-    "time": "60 minutes",
-    "path": "sector-labs/healthcare/ch14-clinical-authority"
+    "id": "14.1",
+    "title": "Clinical Authority Line",
+    "folder": "chapter-14/lab-01-clinical-authority-line",
+    "level": 6,
+    "effort": "60 minutes",
+    "live": false,
+    "break_rule": "dose-in-draft-not-blocked"
   },
   {
-    "id": "Lab 15",
-    "title": "Government Citizen-Impact and Transparency Decision",
-    "chapter": 15,
-    "type": "CONCEPT",
-    "time": "45 minutes",
-    "path": "sector-labs/government/ch15-citizen-impact-transparency"
+    "id": "15.1",
+    "title": "Citizen Impact and Transparency Record",
+    "folder": "chapter-15/lab-01-citizen-impact-and-transparency-record",
+    "level": 6,
+    "effort": "45 minutes",
+    "live": false,
+    "break_rule": "residency-unverified"
   },
   {
-    "id": "Lab 16",
-    "title": "Secure code review pipeline",
-    "chapter": 16,
-    "type": "HANDS-ON",
-    "time": "60 minutes",
-    "path": "labs/04-secure/ch16-secure-code-review"
+    "id": "16.1",
+    "title": "Secure Code Merge Gate",
+    "folder": "chapter-16/lab-01-secure-code-merge-gate",
+    "level": 4,
+    "effort": "60 minutes",
+    "live": true,
+    "break_rule": "write-capable-reviewer"
   },
   {
-    "id": "Lab 17",
+    "id": "17.1",
     "title": "Operating Model Tabletop",
-    "chapter": 17,
-    "type": "HYBRID",
-    "time": "45 minutes",
-    "path": "labs/06-govern/ch17-operating-model"
+    "folder": "chapter-17/lab-01-operating-model-tabletop",
+    "level": 7,
+    "effort": "45 minutes",
+    "live": false,
+    "break_rule": "kill-switch-scope"
   },
   {
-    "id": "Lab 18",
-    "title": "Portfolio Prioritisation and Dashboard",
-    "chapter": 18,
-    "type": "HYBRID",
-    "time": "60 minutes",
-    "path": "labs/08-scale/ch18-portfolio"
+    "id": "18.1",
+    "title": "Portfolio Prioritisation and Executive Dashboard",
+    "folder": "chapter-18/lab-01-portfolio-prioritisation-and-dashboard",
+    "level": 8,
+    "effort": "60 minutes",
+    "live": false,
+    "break_rule": "dashboard-exposes-content"
   },
   {
-    "id": "Closing",
-    "title": "Decision brief self-check",
-    "chapter": "Closing Brief",
-    "type": "CONCEPT",
-    "time": "30 minutes",
-    "path": "assessments/closing-brief"
+    "id": "Capstone",
+    "title": "Claude Adoption Decision Brief",
+    "folder": "capstone/claude-adoption-decision-brief",
+    "level": 8,
+    "effort": "Self-paced",
+    "live": false,
+    "break_rule": "self-check-failed"
   }
 ]
